@@ -297,7 +297,7 @@ its own `⋯`:
 ├──────────────────────────────┤
 │ REPOSITORIES               ⋯ │
 │  ▸ temco-docs      main  ✓   │
-│  ▸ temco-platform  main      │
+│  ▸ T3000_Builder   main      │
 │  ▸ docs/help       folder    │
 ├──────────────────────────────┤
 │ RECENT ACTIVITY            ⋯ │
@@ -376,7 +376,7 @@ its own `⋯`:
 │ read them to cite what they hold, or tick files and draft from the code.     │
 ├──────────────────────────────────────────────────────────────────────────────┤
 │ ▽ temcocontrols                                          organisation        │
-│  ▸ temco-platform   C:\QN\temcocontrols\temco-platform                       │
+│  ▸ T3000_Builder    C:\QN\temcocontrols\T3000_Builder                        │
 │     main · read 12 min ago · 148 pages · 2 errors  [Read] [Draft] [⋯]        │
 │  ▸ temco-docs       C:\QN\temcocontrols\temco-docs                           │
 │     main · never read · local copy on disk         [Read] [Draft] [⋯]        │
@@ -408,7 +408,7 @@ page is the same sources drawn wide, for what a tree row cannot hold: the organi
 ```
 ┌──────────────────────────────────────────────────────────────────────────────┐
 │ REPOSITORY                                                                   │
-│ temco-platform          [ Copy the Clone URL ] [ Open on GitHub ] [ Refresh ]│
+│ T3000_Builder           [ Copy the Clone URL ] [ Open on GitHub ] [ Refresh ]│
 │ What this repository holds that documentation can be written from.           │
 ├──────────────────────────────────────────────────────────────────────────────┤
 │ [ main ]  [ 148 pages ]  [ 2 errors ]  [ read 12 minutes ago ]               │
@@ -458,7 +458,7 @@ says so.
 │   ▸ Reading trends · 3 articles                                               │
 │                                                                              │
 │  DOWNLOADS ─ 2                                                 [ All ]        │
-│   ⬚ Temco Platform 1.144.0 (installer)                     [ Open ]            │
+│   ⬚ T3000 Builder  1.144.0 (installer)                     [ Open ]            │
 │   ⬚ Offline help 1.0.0 (CHM)                              [ Open ]            │
 │                                                                              │
 │  No published version?  [ Build the Site ]   [ Publish ]                       │
@@ -525,7 +525,7 @@ says so.
 │   ( ) Nothing — a blank page                                                 │
 │   (•) The pages already here    ids, titles and headings · 148 pages         │
 │   ( ) A repository's code                                                    │
-│        temco-platform ▾   [ main ]   [ Tick the files… ]  3 files · 41 kB    │
+│        T3000_Builder  ▾   [ main ]   [ Tick the files… ]  3 files · 41 kB    │
 │        ☑ wiring.ts   ☑ torque.ts   ☑ interlocks.ts                           │
 ├──────────────────────────────────────────────────────────────────────────────┤
 │  WHAT SHOULD IT SAY?                                                         │
@@ -544,7 +544,7 @@ Three things are decided on this page and nowhere else:
   afterwards.
 
 `[ Draft ]` writes nothing. It opens the proposal in the PAGE side bar (§4.18); the page exists when **Accept** is pressed,
-and from that moment it carries one line of provenance — `temco-platform · src/commissioning/wiring.ts + 2 · 3f2a1c` — shown
+and from that moment it carries one line of provenance — `T3000_Builder · src/commissioning/wiring.ts + 2 · 3f2a1c` — shown
 on Properties, on **Review**, and in **Registry**.
 
 ### 4.9 Docs ─ the page editor (Temco Editor)
@@ -793,7 +793,7 @@ on Properties, on **Review**, and in **Registry**.
 │ ▸ Commissioning             │   │ note about torque.           │
 │   • Wiring the harness   ◀  │   │                              │
 │   • First power-on          │   │ WRITTEN FROM                │
-│ ▸ Reference                 │   │  temco-platform             │
+│ ▸ Reference                 │   │  T3000_Builder              │
 │                             │   │  wiring.ts · torque.ts      │
 │                             │   │  + 1 more · 41 kB · 3f2a1c  │
 │                             │   │  [ Change the files… ]      │

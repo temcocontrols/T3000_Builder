@@ -1,5 +1,5 @@
 /*---------------------------------------------------------------------------------------------
- *  Temco Platform — the shell.
+ *  T3000 Builder — the shell.
  *  Licensed under the MIT License. See License.txt in the project root for license information.
  *--------------------------------------------------------------------------------------------*/
 
@@ -147,4 +147,4 @@ item(MenuId.MenubarHelpMenu, 'temcoDocs.overview', localize('temco.menu.document
 item(MenuId.MenubarHelpMenu, 'workbench.action.openGlobalKeybindings', localize('temco.menu.shortcuts', "Keyboard Shortcuts"), '1_help', 4);
 item(MenuId.MenubarHelpMenu, 'workbench.action.showLogs', localize('temco.menu.showLogs', "Show Logs"), '3_support', 1);
 item(MenuId.MenubarHelpMenu, 'workbench.action.openIssueReporter', localize('temco.menu.reportIssue', "Report an Issue"), '3_support', 2);
-item(MenuId.MenubarHelpMenu, 'temco.platform.about', localize('temco.menu.about', "About Temco Platform"), '9_about', 1);
+item(MenuId.MenubarHelpMenu, 'temco.platform.about', localize('temco.menu.about', "About T3000 Builder"), '9_about', 1);

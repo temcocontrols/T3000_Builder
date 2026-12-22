@@ -296,7 +296,7 @@ function stateFor(context: vscode.ExtensionContext, page: SettingsPage): unknown
 			return {
 				page,
 				branding: {
-					productName: configuration('temcoWorkbench').get<string>('branding.productName', 'Temco Platform'),
+  					productName: configuration('temcoWorkbench').get<string>('branding.productName', 'T3000 Builder'),
 					accent: configuration('temcoWorkbench').get<string>('branding.accent', '#0078d4')
 				}
 			};

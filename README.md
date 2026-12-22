@@ -1,6 +1,6 @@
-# Temco Platform
+# T3000 Builder
 
-Temco Platform is the desktop application Temco uses to produce the documentation that ships with its products. It reads a product repository's pages, builds the site and the offline help from them, and publishes the result to [Temco Learn](https://github.com/temcocontrols/temco-learn), where it is released, downloaded, and shipped inside the product.
+T3000 Builder is the desktop application Temco uses to produce the documentation that ships with its products. It reads a product repository's pages, builds the site and the offline help from them, and publishes the result to [Temco Learn](https://github.com/temcocontrols/temco-learn), where it is released, downloaded, and shipped inside the product.
 
 The application is built on VS Code - the open-source Code - OSS tree, base `1.144.0` - so the editor, the terminal, source control and the extension model are the familiar ones. Everything Temco adds is a module: a real extension with one namespace and one purpose, compiled into the application, with nothing to install.
 
@@ -8,12 +8,12 @@ The application is built on VS Code - the open-source Code - OSS tree, base `1.1
 
 | | |
 |---|---|
-| Application | `temco-platform` in `product.json`, window title **Temco Platform** |
+| Application | `t3000-builder` in `product.json`, window title **T3000 Builder** |
 | Branch that ships | `t3000-platform` - the default branch, and the only branch a release is cut from |
 | Branch that mirrors upstream | `main` - never edited, never released |
 | Distance from `main` | everything Temco wrote: `main` carries none of it |
 | Modules | 14 folders: 10 active, 4 reserved |
-| Seams into VS Code | 2 additive lines ([entry-points.md](docs/temco-platform/entry-points.md)) |
+| Seams into VS Code | 2 additive lines ([entry-points.md](docs/t3000-builder/entry-points.md)) |
 | A release is | a tag `v<version>` on `t3000-platform`, built by [`.github/workflows/release.yml`](.github/workflows/release.yml) |
 
 ## What it replaces
@@ -116,7 +116,7 @@ scripts\code.bat       # Windows
 
 ## The first release, in order
 
-1. **Commit what is pending on `t3000-platform`** - the release workflow, this README and `docs/temco-platform/README.md` - and push it:
+1. **Commit what is pending on `t3000-platform`** - the release workflow, this README and `docs/t3000-builder/README.md` - and push it:
 
    ```bash
    git push origin t3000-platform
@@ -129,7 +129,7 @@ scripts\code.bat       # Windows
 4. **Tag that commit and push the tag.**
 
    ```bash
-   git tag -a v1.144.0 -m "Temco Platform 1.144.0"
+   git tag -a v1.144.0 -m "T3000 Builder 1.144.0"
    git push origin v1.144.0
    ```
 
@@ -160,15 +160,15 @@ The number is a floor, not an appointment - nothing forces a Temco release when 
 
 | Document | Covers |
 |---|---|
-| [`docs/temco-platform/README.md`](docs/temco-platform/README.md) | the shell and the modules: what owns what, and where code goes |
-| [`docs/temco-platform/modules/README.md`](docs/temco-platform/modules/README.md) | the module register, ownership, and how two modules may talk |
-| [`docs/temco-platform/naming.md`](docs/temco-platform/naming.md) | every identifier, title and namespace |
-| [`docs/temco-platform/entry-points.md`](docs/temco-platform/entry-points.md) | the two seams where product code joins VS Code |
-| [`docs/temco-platform/catalog.md`](docs/temco-platform/catalog.md) | the catalog the platform reads and writes |
+| [`docs/t3000-builder/README.md`](docs/t3000-builder/README.md) | the shell and the modules: what owns what, and where code goes |
+| [`docs/t3000-builder/modules/README.md`](docs/t3000-builder/modules/README.md) | the module register, ownership, and how two modules may talk |
+| [`docs/t3000-builder/naming.md`](docs/t3000-builder/naming.md) | every identifier, title and namespace |
+| [`docs/t3000-builder/entry-points.md`](docs/t3000-builder/entry-points.md) | the two seams where product code joins VS Code |
+| [`docs/t3000-builder/catalog.md`](docs/t3000-builder/catalog.md) | the catalog the platform reads and writes |
 | [`docs/temco-learn/README.md`](docs/temco-learn/README.md) | the published site: content model, engine, offline artifacts, review flow |
 | [`docs/temco-learn/content-package.md`](docs/temco-learn/content-package.md) | what a product ships for the site to build |
 | [`docs/README.md`](docs/README.md) | the map of all of the above |
 
 ## Credit
 
-Temco Platform is a fork of [Code - OSS](https://github.com/microsoft/vscode), which Microsoft and the community develop under the MIT license in [`LICENSE.txt`](LICENSE.txt). The parts of this repository that come from there are kept byte for byte, which is why upstream changes can still be merged; the parts Temco wrote live in `src/temco/`, `extensions/temco-*/`, `product.json`, `resources/` and `docs/`.
+T3000 Builder is a fork of [Code - OSS](https://github.com/microsoft/vscode), which Microsoft and the community develop under the MIT license in [`LICENSE.txt`](LICENSE.txt). The parts of this repository that come from there are kept byte for byte, which is why upstream changes can still be merged; the parts Temco wrote live in `src/temco/`, `extensions/temco-*/`, `product.json`, `resources/` and `docs/`.

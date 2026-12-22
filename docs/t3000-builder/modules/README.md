@@ -80,7 +80,7 @@ extensions/temco-<module>/
 └── scripts/               module-local gates
 ```
 
-Its documentation is `docs/temco-platform/modules/temco-<module>/` **in this repository**, not a `docs` folder inside the module.
+Its documentation is `docs/t3000-builder/modules/temco-<module>/` **in this repository**, not a `docs` folder inside the module.
 There is no `.vscodeignore`: the platform build packages a built-in module, `vsce` does not.
 
 ## Contract
@@ -99,7 +99,7 @@ There is no `.vscodeignore`: the platform build packages a built-in module, `vsc
 3. `tsconfig.json` extends `../tsconfig.base.json`.
 4. Store everything under its own id's storage.
 5. Add its gate to the release list: `tsc`, plus its own behaviour check where it has one.
-6. Write its page in `docs/temco-platform/modules/temco-<module>/`: commands, settings, storage, and what it must not own.
+6. Write its page in `docs/t3000-builder/modules/temco-<module>/`: commands, settings, storage, and what it must not own.
 7. Compile it with the platform build (`npm run gulp compile-extension:temco-<module>`) and check it loads.
 
 Nothing else is required: the build picks up any folder with a `package.json`, the root install brings in its dependencies, and web builds skip it automatically.

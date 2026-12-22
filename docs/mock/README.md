@@ -12,7 +12,7 @@ Open [`index.html`](index.html) in a browser. There is no build step, no server,
 | mock data, invented to fill the layout | a fixture, or anything the extensions read |
 | plain static files under `docs/` | part of the build, the package or the shipped app |
 
-Every number in it — 1,254 pages, 34 devices, 17 drafts — is invented. The **names** are not: modules, areas, surfaces and states come from [`../temco-platform/modules/README.md`](../temco-platform/modules/README.md), so a layout decision here is about the product that exists.
+Every number in it — 1,254 pages, 34 devices, 17 drafts — is invented. The **names** are not: modules, areas, surfaces and states come from [`../t3000-builder/modules/README.md`](../t3000-builder/modules/README.md), so a layout decision here is about the product that exists.
 
 ## The window
 
@@ -311,7 +311,7 @@ run and trust. `studio.html` stays because it is still the fastest place to argu
 no extension host and no reload. Do not port from it by copying; read it for the decision, then make the change in
 `webview/docs/`. What it shows beyond the shipped surface (convert, publish queue, history restore, the revision
 graph) is drawn for a module that does not exist yet, and belongs to the design in
-[`../temco-platform/platform-design.md`](../temco-platform/platform-design.md).
+[`../t3000-builder/platform-design.md`](../t3000-builder/platform-design.md).
 
 It is **not** built from `M.views` — it is a small React 19 app that imports the real `@fluentui/react-components` through an import map, and it *does* things rather than drawing them: editing creates revisions, convert really makes a derived asset, publish really queues jobs that advance, history really restores.
 

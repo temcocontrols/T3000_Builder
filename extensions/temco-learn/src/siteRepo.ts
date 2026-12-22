@@ -63,7 +63,7 @@ export function siteUrl(port = sitePort()): string {
  * The site routes on the **path** — `/t3000/2026.01/control/inputs` — and ships a `404.html` that answers a deep address
  * on a host with no SPA rewrite, which is how GitHub Pages serves it. This used to build a fragment (`/#/t3000/1.0`),
  * which is what the site did once: nothing reads a fragment now, so every address the module opened landed on the site's
- * home — the row for "Temco Platform 1.0" in the library looked like a project that was not on the site at all.
+ * home — the row for "T3000 Builder 1.0" in the library looked like a project that was not on the site at all.
  *
  * `base` is whichever address is running, and `href` is a page's own path inside the version (`control/inputs`), so its
  * slashes are kept: one segment would never match a nested page.

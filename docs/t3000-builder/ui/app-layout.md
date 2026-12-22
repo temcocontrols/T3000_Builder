@@ -1,11 +1,11 @@
 # The application window
 
-What the extension looks like inside **Temco Platform** — the shell's panels are unmodified, and only
+What the extension looks like inside **T3000 Builder** — the shell's panels are unmodified, and only
 two of the five areas are ours.
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────────────────────────┐
-│ Temco Platform  -  T3000Webview-EEZ-Studio                                           │
+│ T3000 Builder  -  T3000Webview-EEZ-Studio                                           │
 ├──────────────────────────────────────────────────────────────────────────────────────────────┤
 │   │ CONTENT             │ data-points.md              Preview │ TEMCO AI          (local AI) │
 │   ├─────────────────────┼─────────────────────────────────────┼──────────────────────────────┤
@@ -54,7 +54,7 @@ What the extension does in that relationship is be the **hand-off target**. A da
 editor (`vscode://file/…`), and this is where the page gets fixed:
 
 ```
-┌── PRODUCT REPO ── the content lives here ──┐    ┌── THE EDITOR ── Temco Platform / plain VS Code ──┐
+┌── PRODUCT REPO ── the content lives here ──┐    ┌── THE EDITOR ── T3000 Builder / plain VS Code ──┐
 │                                            │    │                                                          │
 │  docs/t3000/**            the pages         │    │  ▣ Temco Docs            (activity bar, ours)       │
 │  docs/help/registry.json  the structure     │    │   ┌──────────────────────────────────────────────────┐   │

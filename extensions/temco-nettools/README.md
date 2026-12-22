@@ -7,7 +7,7 @@ _reserved — no code here yet. The folder has no `package.json`, so the build i
 | Extension id | `temcocontrols.temco-nettools` |
 | Namespace | `temcoNettools` |
 | State | reserved |
-| Register | [`docs/temco-platform/modules/README.md`](../../docs/temco-platform/modules/README.md) |
+| Register | [`docs/t3000-builder/modules/README.md`](../../docs/t3000-builder/modules/README.md) |
 
 ## What it will own
 

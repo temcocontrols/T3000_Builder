@@ -225,7 +225,7 @@ import './contrib/keybindings/electron-browser/systemWideKeybindings.contributio
 
 //#region --- temco (fork)
 
-// TEMCO: fork edit — the shell's single entry point. See docs/temco-platform/entry-points.md.
+// TEMCO: fork edit — the shell's single entry point. See docs/t3000-builder/entry-points.md.
 import '../../temco/temco.contribution.js';
 
 //#endregion

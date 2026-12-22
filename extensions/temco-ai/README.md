@@ -1,6 +1,6 @@
 # temco-ai
 
-The local-AI module of Temco Platform. It runs a model on this machine and answers from the documentation it is
+The local-AI module of T3000 Builder. It runs a model on this machine and answers from the documentation it is
 given — it is the module that drafts a page's body, and the module that says what a source's documentation is
 missing.
 
@@ -9,7 +9,7 @@ missing.
 | Extension id | `temcocontrols.temco-ai` |
 | Namespace | `temcoAi` |
 | State | active |
-| Register | [`docs/temco-platform/modules/README.md`](../../docs/temco-platform/modules/README.md) |
+| Register | [`docs/t3000-builder/modules/README.md`](../../docs/t3000-builder/modules/README.md) |
 
 ## What it owns
 

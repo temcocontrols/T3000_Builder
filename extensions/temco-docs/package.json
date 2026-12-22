@@ -1,17 +1,17 @@
 {
   "name": "temco-docs",
   "displayName": "Temco Docs",
-  "description": "Temco Docs — the documentation module of Temco Platform: keeps product documentation in step with the code, with a local AI drafting the updates.",
+  "description": "Temco Docs — the documentation module of T3000 Builder: keeps product documentation in step with the code, with a local AI drafting the updates.",
   "version": "0.0.1",
   "publisher": "temcocontrols",
   "private": true,
   "license": "UNLICENSED",
   "repository": {
     "type": "git",
-    "url": "https://github.com/temcocontrols/temco-platform.git"
+    "url": "https://github.com/temcocontrols/T3000_Builder.git"
   },
   "bugs": {
-    "url": "https://github.com/temcocontrols/temco-platform/issues"
+    "url": "https://github.com/temcocontrols/T3000_Builder/issues"
   },
   "engines": {
     "vscode": "^1.143.0"

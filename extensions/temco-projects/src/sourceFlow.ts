@@ -76,7 +76,7 @@ function githubSend(path: string, agent?: https.Agent): Promise<GitHubAnswer> {
 			{
 				host: 'api.github.com',
 				path,
-				headers: { 'user-agent': 'temco-platform', accept: 'application/vnd.github+json' },
+				headers: { 'user-agent': 't3000-builder', accept: 'application/vnd.github+json' },
 				timeout: 12000,
 				...(agent ? { agent } : {})
 			},

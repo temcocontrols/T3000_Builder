@@ -776,9 +776,9 @@
 				'</div>' +
 				ui.rule({ label: 'Identity', count: '3 settings' }) +
 				'<div class="settings-rows">' +
-				ui.formRow('Product name', 'Drawn in the title bar and the About window.', '<input class="input" value="Temco Platform" aria-label="Product name">') +
+				ui.formRow('Product name', 'Drawn in the title bar and the About window.', '<input class="input" value="T3000 Builder" aria-label="Product name">') +
 				ui.formRow('Accent colour', 'Used for focus, selection and the active container indicator.', '<input class="input" value="#0078d4" aria-label="Accent colour">') +
-				ui.formRow('Welcome page', 'The walkthrough shown on a fresh profile.', '<select class="select" aria-label="Welcome page"><option>Temco Platform</option><option>None</option></select>') +
+				ui.formRow('Welcome page', 'The walkthrough shown on a fresh profile.', '<select class="select" aria-label="Welcome page"><option>T3000 Builder</option><option>None</option></select>') +
 				'</div>';
 			return ui.view(body);
 		}

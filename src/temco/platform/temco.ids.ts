@@ -1,5 +1,5 @@
 /*---------------------------------------------------------------------------------------------
- *  Temco Platform — the shell.
+ *  T3000 Builder — the shell.
  *  Licensed under the MIT License. See License.txt in the project root for license information.
  *--------------------------------------------------------------------------------------------*/
 
@@ -8,7 +8,7 @@ import { localize } from '../../vs/nls.js';
 /**
  * Every id and title the shell owns, in one place.
  *
- * The naming rules are in `docs/temco-platform/naming.md`: the namespace belongs to the part that
+ * The naming rules are in `docs/t3000-builder/naming.md`: the namespace belongs to the part that
  * owns the feature, so a module's ids start with its own namespace (`temcoDocs.*`) and the shell's
  * start with `temco.platform.*`.
  */
@@ -89,9 +89,9 @@ export const TEMCO_AI_TITLE = localize('temco.aiTitle', "AI Hub");
 export const TEMCO_DISCOVER_TITLE = localize('temco.discoverTitle', "Discover Devices");
 export const TEMCO_CAPTURE_TITLE = localize('temco.captureTitle', "New Capture");
 export const TEMCO_SHOW_LOGS_TITLE = localize('temco.showLogsTitle', "Show Logs");
-export const TEMCO_ABOUT_TITLE = localize('temco.aboutTitle', "About Temco Platform");
+export const TEMCO_ABOUT_TITLE = localize('temco.aboutTitle', "About T3000 Builder");
 export const TEMCO_DOCUMENTATION_TITLE = localize('temco.documentationTitle', "Open Documentation");
 export const TEMCO_WELCOME_TITLE = localize('temco.welcomeTitle', "Welcome");
 export const TEMCO_SETTINGS_TITLE = localize('temco.settingsTitle', "Settings");
 export const TEMCO_HELP_TITLE = localize('temco.helpTitle', "Help");
-export const TEMCO_PLATFORM_TITLE = localize('temco.platformTitle', "Temco Platform");
+export const TEMCO_APP_TITLE = localize('temco.platformTitle', "T3000 Builder");

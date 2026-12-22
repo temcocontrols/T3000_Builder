@@ -8,7 +8,7 @@ Screenshots, self-check and issue reporting from inside T3000. The page is React
 |---|---|---|---|---|
 | 1 | Documentation | temco-learn | published site, `Help ▸ Documentation (F1)` | clients |
 | 2 | Report an Issue | new | React page `/#/report` on `:9103` | clients |
-| 3 | Triage | temco-platform | GitHub Actions + the issue | us |
+| 3 | Triage | t3000-builder | GitHub Actions + the issue | us |
 
 ## 2. Architecture
 

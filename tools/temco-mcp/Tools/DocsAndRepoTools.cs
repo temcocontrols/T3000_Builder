@@ -25,7 +25,7 @@ public sealed class DocsTools(IPlatformApi platform, Audit audit)
     [McpServerTool(Name = "docs.read", Title = "Read a documentation page", ReadOnly = true, Destructive = false, Idempotent = true, OpenWorld = false)]
     [Description("One documentation page, by the path docs.search or docs.outline returned.")]
     public Task<CallToolResult> Read(
-        [Description("Page path, for example temco-platform/design/authoring-and-msdn-output.md.")] string path,
+        [Description("Page path, for example t3000-builder/design/authoring-and-msdn-output.md.")] string path,
         CancellationToken cancellationToken = default) =>
         ToolResults.Guard(async () =>
         {

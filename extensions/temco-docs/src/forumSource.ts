@@ -48,7 +48,7 @@ export async function readJson<T>(url: string): Promise<SiteAnswer<T>> {
 	let response: Response;
 	try {
 		response = await fetch(url, {
-			headers: { accept: 'application/json', 'user-agent': 'temco-platform' },
+				headers: { accept: 'application/json', 'user-agent': 't3000-builder' },
 			signal: AbortSignal.timeout(20_000)
 		});
 	} catch (error) {

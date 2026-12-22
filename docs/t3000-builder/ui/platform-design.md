@@ -345,7 +345,7 @@ names, and the difference is recorded here rather than left to be discovered:
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────────────────────────┐
-│ Temco Platform — T3000 Developer Help                                     ⌘  ▢  ✕     │
+│ T3000 Builder  — T3000 Developer Help                                     ⌘  ▢  ✕     │
 ├──────────────┬──────────────────────────────────────────────────────────┬────────────────────┤
 │ ▣ Temco      │  Document — T3000 Developer Help  v1.4        [ Build ▾ ] │ TEMCO AI           │
 │              │  ─────────────────────────────────────────────────────── │                    │

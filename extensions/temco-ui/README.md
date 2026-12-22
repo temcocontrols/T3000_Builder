@@ -11,7 +11,7 @@ The application's shared UI conventions. Two rules, each decided once for the wh
 | Namespace | `temcoUi` |
 | State | active |
 | Surface | none — no command, no view, no setting |
-| Register | [`docs/temco-platform/modules/README.md`](../../docs/temco-platform/modules/README.md) |
+| Register | [`docs/t3000-builder/modules/README.md`](../../docs/t3000-builder/modules/README.md) |
 
 ## What it owns
 

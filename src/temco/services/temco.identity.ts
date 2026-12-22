@@ -1,5 +1,5 @@
 /*---------------------------------------------------------------------------------------------
- *  Temco Platform — the shell.
+ *  T3000 Builder — the shell.
  *  Licensed under the MIT License. See License.txt in the project root for license information.
  *--------------------------------------------------------------------------------------------*/
 
@@ -7,7 +7,7 @@ import { localize } from '../../vs/nls.js';
 import { InstantiationType, registerSingleton } from '../../vs/platform/instantiation/common/extensions.js';
 import { createDecorator } from '../../vs/platform/instantiation/common/instantiation.js';
 import { IProductService } from '../../vs/platform/product/common/productService.js';
-import { TEMCO_PLATFORM_TITLE } from '../platform/temco.ids.js';
+import { TEMCO_APP_TITLE } from '../platform/temco.ids.js';
 
 /**
  * The shell's knowledge of what this application is.
@@ -40,7 +40,7 @@ class TemcoIdentityService implements ITemcoIdentityService {
 	) { }
 
 	get name(): string {
-		return this.productService.nameLong || TEMCO_PLATFORM_TITLE;
+		return this.productService.nameLong || TEMCO_APP_TITLE;
 	}
 
 	get version(): string {

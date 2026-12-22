@@ -1,6 +1,6 @@
-# Temco Platform — architecture
+# T3000 Builder — architecture
 
-Temco Platform is the **authoring** application: a desktop app built on a VS Code fork where documentation is written, organised into projects, built into a website — plus a whole-guide PDF and a Windows help file — and published to [Temco Learn](../temco-learn/README.md), the site readers open.
+T3000 Builder is the **authoring** application: a desktop app built on a VS Code fork where documentation is written, organised into projects, built into a website — plus a whole-guide PDF and a Windows help file — and published to [Temco Learn](../temco-learn/README.md), the site readers open.
 
 Everything Temco builds is either **the shell** (application behaviour) or **a module** (a feature).
 
@@ -25,7 +25,7 @@ write  →  build  →  add  →  make the downloads  →  publish  →  GitHub 
 
 | Repository | Is |
 |---|---|
-| `temco-platform` | the application: the shell and every module |
+| `T3000_Builder` | the application: the shell and every module |
 | `temco-learn` | the published documentation site ([Temco Learn](../temco-learn/README.md)) |
 
 The application and all its modules live in one repository. `temco-learn` is separate because it is a published artifact, not a module.
@@ -33,7 +33,7 @@ The application and all its modules live in one repository. `temco-learn` is sep
 ## Layout
 
 ```text
-temco-platform/
+T3000_Builder/
 ├── product.json                     product name, icons, default settings, policy
 ├── resources/                       logos, installer art, application icons
 ├── src/
@@ -98,7 +98,7 @@ extensions/temco-<module>/
 └── scripts/               module-local gates
 ```
 
-A module's documentation lives in `docs/temco-platform/modules/temco-<module>/` ([../modules/README.md](./modules/README.md)), never in a `docs` folder inside the module.
+A module's documentation lives in `docs/t3000-builder/modules/temco-<module>/` ([../modules/README.md](./modules/README.md)), never in a `docs` folder inside the module.
 
 | State | Contents | Build effect |
 |---|---|---|
@@ -227,7 +227,7 @@ A release is a **tag on `t3000-platform`**. GitHub builds the installers from it
 3. **Leave `package.json`'s `version` alone.** It carries the VS Code base (`1.144.0` today) and is what the application reports to extensions that are not built in, where `engines.vscode` is enforced: a lower number, or a prerelease suffix, is refused. A Temco build number is the patch digit (`1.144.1`). What an upstream sync does to the number is in [the root README](../../README.md#later-releases).
 4. **Tag that commit and push the tag.**
    ```bash
-   git tag -a v<version> -m "Temco Platform <version>"
+   git tag -a v<version> -m "T3000 Builder <version>"
    git push origin v<version>
    ```
    *Actions → Release* then builds on three runners and leaves a draft Release. Check the assets, publish it.
@@ -237,24 +237,24 @@ A release is a **tag on `t3000-platform`**. GitHub builds the installers from it
 ```bash
 # 1. the version the installer will report, and the tag, are the same number
 #    edit "version" in package.json
-git commit -am "Temco Platform <version>"
+git commit -am "T3000 Builder <version>"
 git push origin t3000-platform
 
 # 2. the tag is the release
-git tag -a v<version> -m "Temco Platform <version>"
+git tag -a v<version> -m "T3000 Builder <version>"
 git push origin v<version>
 ```
 
 Then open *Actions → Release*. Three runners build in parallel — Windows x64, Linux x64, macOS arm64 — and a **draft**
-Release named `Temco Platform <version>` is created with:
+Release named `T3000 Builder <version>` is created with:
 
 | Asset | Is |
 |---|---|
-| `TemcoPlatform-win32-x64-<version>.zip` | the unpacked app: run `Temco Platform.exe` |
+| `T3000Builder-win32-x64-<version>.zip` | the unpacked app: run `T3000 Builder.exe` |
 | `*Setup*.exe` | the per-user Windows installer, no admin rights needed |
-| `temco-platform_<version>_amd64.deb` | the Debian/Ubuntu package |
-| `temco-platform-linux-x64-<version>.tar.gz` | the unpacked Linux app |
-| `TemcoPlatform-darwin-arm64-<version>.zip` | Apple silicon only |
+| `t3000-builder_<version>_amd64.deb` | the Debian/Ubuntu package |
+| `t3000-builder-linux-x64-<version>.tar.gz` | the unpacked Linux app |
+| `T3000Builder-darwin-arm64-<version>.zip` | Apple silicon only |
 
 Check the assets, then publish the draft. Nothing is released while it is a draft.
 

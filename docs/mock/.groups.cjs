@@ -1,6 +1,6 @@
-const { chromium } = require('c:/QN/temcocontrols/temco-platform/node_modules/playwright');
+const { chromium } = require('../../node_modules/playwright');
 
-const base = 'file:///C:/QN/temcocontrols/temco-platform/docs/mock/index.html#/';
+const base = require('url').pathToFileURL(require('path').join(__dirname, 'index.html')).href + '#/';
 
 (async () => {
 	const browser = await chromium.launch();

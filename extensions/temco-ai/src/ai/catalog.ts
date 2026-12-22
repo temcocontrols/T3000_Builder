@@ -173,7 +173,7 @@ export const MODELS: readonly CatalogEntry[] = [
  * `temco-mcp-<rid>.tar.gz`: a fixed tag would send a newer application to an older build, or to nothing at all.
  */
 export const TOOL_SERVER_RELEASE = `v${vscode.version.split('-')[0]}`;
-const TOOL_SERVER_ROOT = `https://github.com/temcocontrols/temco-platform/releases/download/${TOOL_SERVER_RELEASE}`;
+const TOOL_SERVER_ROOT = `https://github.com/temcocontrols/T3000_Builder/releases/download/${TOOL_SERVER_RELEASE}`;
 
 function toolServer(rid: string, platform: string, architecture: string, label: string): CatalogEntry {
   return {

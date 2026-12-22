@@ -1,6 +1,6 @@
 # resources/temco
 
-Art for **Temco Platform**. The folder exists so the branded assets have one home that is ours, and so the
+Art for **T3000 Builder**. The folder exists so the branded assets have one home that is ours, and so the
 build's own art (`resources/win32`, `resources/darwin`, `resources/linux`) is never edited in place until we
 choose to.
 

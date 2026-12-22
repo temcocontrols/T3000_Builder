@@ -422,7 +422,7 @@
 		}
 		/* The bar names the path, not the whole chrome. The side bar already shows the module and
 		   its groups, so a module with a single section contributes one level rather than two:
-		   "Settings › Temco Platform › Modules" named Settings twice and pointed at a group with no
+		   "Settings › T3000 Builder › Modules" named Settings twice and pointed at a group with no
 		   sibling to distinguish it from. A level is also a place you can go back to, so every
 		   segment above the page is a button. */
 		var parts = [crumb(view.moduleLabel, view.moduleDefaultView)];
@@ -449,7 +449,7 @@
 		if (!view) {
 			el.editor.innerHTML =
 				'<div class="watermark">' +
-				'<div class="watermark__title">Temco Platform</div>' +
+				'<div class="watermark__title">T3000 Builder</div>' +
 				'<div class="watermark__keys">' +
 				'<span>Show Command Palette</span><span><kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>P</kbd></span>' +
 				'<span>Quick Open</span><span><kbd>Ctrl</kbd> <kbd>P</kbd></span>' +
@@ -467,7 +467,7 @@
 		if (module.onMount) {
 			module.onMount(el.editor);
 		}
-		document.title = view.label + ' — Temco Platform';
+		document.title = view.label + ' — T3000 Builder';
 	}
 
 	function renderChatContext() {
@@ -600,10 +600,10 @@
 		} else if (panelTab === 'terminal') {
 			html =
 				'<div class="panel__terminal">' +
-				ui.esc('Temco Platform · pwsh 7.4\n') +
-				'<span style="color:var(--ok)">PS C:\\QN\\temcocontrols\\temco-platform&gt;</span> npm run check-temco\n' +
+				ui.esc('T3000 Builder · pwsh 7.4\n') +
+				'<span style="color:var(--ok)">PS C:\\QN\\temcocontrols\\T3000_Builder&gt;</span> npm run check-temco\n' +
 				ui.esc('7 modules, no dependency loops, every menu id declared.\n') +
-				'<span style="color:var(--ok)">PS C:\\QN\\temcocontrols\\temco-platform&gt;</span> <span class="panel__muted">▌</span>' +
+				'<span style="color:var(--ok)">PS C:\\QN\\temcocontrols\\T3000_Builder&gt;</span> <span class="panel__muted">▌</span>' +
 				'</div>';
 		} else {
 			html =
@@ -884,7 +884,7 @@
 			{ label: 'Show Logs', run: function () { openView('help/logs'); } },
 			{ label: 'Report an Issue', run: function () { openView('help/issue'); } },
 			{ separator: true },
-			{ label: 'About Temco Platform', run: function () { openView('help/about'); } }
+			{ label: 'About T3000 Builder', run: function () { openView('help/about'); } }
 		]
 	};
 
@@ -1370,7 +1370,7 @@
 				return;
 			}
 			case 'about':
-				toast('Temco Platform 1.143.0 · layout mock · not a build.');
+				toast('T3000 Builder 1.143.0 · layout mock · not a build.');
 				return;
 			default:
 				if (name && name.indexOf('toast-') === 0) {

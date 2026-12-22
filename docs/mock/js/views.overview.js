@@ -18,7 +18,7 @@
 		render: function () {
 			var body =
 				ui.pageHead({
-					eyebrow: 'Temco Platform',
+					eyebrow: 'T3000 Builder',
 					title: 'Overview',
 					icon: 'home',
 					desc: 'What the platform holds, what changed since you last looked, and the one thing that needs you next.',

@@ -19,7 +19,7 @@
 // is deliberately outside every `media/` folder, so the site only ever holds what a page actually shows.
 //
 // What this does not do is annotate. Marking up the image needs the callout decision
-// (`docs/temco-platform/ui/authoring-flow.md`); a screen that lands where the page already expects it is useful
+// (`docs/t3000-builder/ui/authoring-flow.md`); a screen that lands where the page already expects it is useful
 // without it, and nothing here has to be undone when annotation arrives.
 
 import { execFile } from 'child_process';

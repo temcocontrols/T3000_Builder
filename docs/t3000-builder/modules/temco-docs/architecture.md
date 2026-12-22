@@ -14,7 +14,7 @@ C:\QN\temcocontrols\
 │   ├─ dist/docs/                 the rendered copy, and the package the site reads
 │   └─ scripts/docs-*.mjs         the build side: registry, gates, changelog, media
 │
-├─ temco-platform                 this repository — the fork of VS Code: the shell, the modules, the build
+├─ T3000_Builder                  this repository — the fork of VS Code: the shell, the modules, the build
 │   ├─ extensions/temco-docs/     the module — every documentation feature lives here
 │   │   ├─ src/registry.ts        reads the registry, runs the structural checks
 │   │   ├─ src/tree.ts            the Content view: areas, chapters, pages, gaps
@@ -64,7 +64,7 @@ C:\QN\temcocontrols\
 
 ```
    the application   →  TemcoStudio-Setup.exe
-                        ├─ the branded build of VS Code  ("Temco Platform")
+                        ├─ the branded build of VS Code  ("T3000 Builder")
                         └─ + the module, built in — one installer, one update path
 
    plain VS Code     →  the same module, run from the platform's sources

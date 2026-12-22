@@ -5,7 +5,7 @@ One consolidated design for the documentation center. It supersedes the layout s
 ## 1. The model
 
 ```
- Sources ─► Temco Platform (authoring) ─► Product package ─► Temco Learn (website)
+ Sources ─► T3000 Builder  (authoring) ─► Product package ─► Temco Learn (website)
  repos, pdf,   projects · AI · review       products/<id>/       search · downloads · versions
  word, chm                                  manifest.json
                                             docs/ api/ guides/ assets/ releases/
@@ -13,7 +13,7 @@ One consolidated design for the documentation center. It supersedes the layout s
 
 | System | Job | Where |
 |---|---|---|
-| **Temco Platform** | where people work: projects, sources, AI drafts, review, generate | this repository |
+| **T3000 Builder** | where people work: projects, sources, AI drafts, review, generate | this repository |
 | **Product package** | the unit of exchange; a plug-in the portal discovers | `products/<id>/` |
 | **Temco Learn** | the reader's MSDN-style portal | the `temco-learn` repository |
 | **DocFX** | one pluggable build engine; CHM and PDF are other exporters | invoked by Build, never a surface |

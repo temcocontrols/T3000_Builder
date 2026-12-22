@@ -22,7 +22,7 @@ because that is where the content has to be.
 
 | Name | What it is |
 |---|---|
-| **Temco Platform** | the application: the branded build of VS Code, with these modules built in |
+| **T3000 Builder** | the application: the branded build of VS Code, with these modules built in |
 | **Temco Docs** | this module — the documentation features, in the application and in an ordinary VS Code window |
 | **Temco Learn** | the published site: the documentation people read |
 

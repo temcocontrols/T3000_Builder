@@ -10,7 +10,7 @@ name: Release
 #
 # How to cut a release:
 #   1. bump `version` in package.json, commit it
-#   2. git tag -a v<that version> -m "Temco Platform <that version>"
+#   2. git tag -a v<that version> -m "T3000 Builder <that version>"
 #   3. git push origin v<that version>
 # To rebuild a tag that already exists, run this workflow by hand with its name.
 #
@@ -304,7 +304,7 @@ jobs:
         run: |
           $version = "${{ needs.guard.outputs.version }}"
           New-Item -ItemType Directory -Force staging | Out-Null
-          Compress-Archive -Path ../VSCode-win32-x64 -DestinationPath "staging/TemcoPlatform-win32-x64-$version.zip"
+          Compress-Archive -Path ../VSCode-win32-x64 -DestinationPath "staging/T3000Builder-win32-x64-$version.zip"
           Get-ChildItem .build/win32-x64/user-setup -Filter *.exe | Copy-Item -Destination staging
           Get-ChildItem staging | Select-Object Name, Length
 
@@ -314,10 +314,10 @@ jobs:
           set -euo pipefail
           version="${{ needs.guard.outputs.version }}"
           mkdir -p staging
-          tar -czf "staging/temco-platform-linux-x64-$version.tar.gz" -C .. VSCode-linux-x64
+          tar -czf "staging/t3000-builder-linux-x64-$version.tar.gz" -C .. VSCode-linux-x64
           deb="$(find .build/linux/deb -name '*.deb' -type f | head -n 1)"
           if [ -z "$deb" ]; then echo "::error::The .deb build produced no package."; exit 1; fi
-          cp "$deb" "staging/temco-platform_${version}_amd64.deb"
+          cp "$deb" "staging/t3000-builder_${version}_amd64.deb"
           ls -l staging
 
       - name: Stage (macOS)
@@ -328,7 +328,7 @@ jobs:
           mkdir -p staging
           app="$(find ../VSCode-darwin-arm64 -maxdepth 1 -name '*.app' | head -n 1)"
           if [ -z "$app" ]; then echo "::error::The macOS build produced no .app bundle."; exit 1; fi
-          ditto -c -k --keepParent "$app" "staging/TemcoPlatform-darwin-arm64-$version.zip"
+          ditto -c -k --keepParent "$app" "staging/T3000Builder-darwin-arm64-$version.zip"
           ls -l staging
 
       - uses: actions/upload-artifact@v4
@@ -364,10 +364,10 @@ jobs:
           mkdir -p release
           missing=''
           add() { missing="${missing}${missing:+, }$1"; }
-          ls release/TemcoPlatform-win32-x64-*.zip >/dev/null 2>&1 || add 'Windows zip'
+          ls release/T3000Builder-win32-x64-*.zip >/dev/null 2>&1 || add 'Windows zip'
           ls release/*.exe                      >/dev/null 2>&1 || add 'Windows installer'
           ls release/*amd64.deb                 >/dev/null 2>&1 || add 'Linux .deb'
-          ls release/temco-platform-linux-x64-*.tar.gz >/dev/null 2>&1 || add 'Linux tarball'
+          ls release/t3000-builder-linux-x64-*.tar.gz >/dev/null 2>&1 || add 'Linux tarball'
           if [ -n "$missing" ]; then
             echo "::error::Nothing was published: the build produced no $missing. Fix that platform and run this again."
             exit 1
@@ -385,9 +385,9 @@ jobs:
           version="${{ needs.guard.outputs.version }}"
           echo "" > release/PLATFORMS.md
           echo "## Platforms" >> release/PLATFORMS.md
-          if ls release/TemcoPlatform-darwin-arm64-*.zip >/dev/null 2>&1; then
+          if ls release/T3000Builder-darwin-arm64-*.zip >/dev/null 2>&1; then
             echo "" >> release/PLATFORMS.md
-            echo "- \`TemcoPlatform-darwin-arm64-$version.zip\` — the application for Apple silicon, as a zip of the \`.app\`" >> release/PLATFORMS.md
+            echo "- \`T3000Builder-darwin-arm64-$version.zip\` — the application for Apple silicon, as a zip of the \`.app\`" >> release/PLATFORMS.md
           else
             echo "" >> release/PLATFORMS.md
             echo "Windows and Linux are here. **macOS arm64 is not in this build:** only those two are built by a tag, and" >> release/PLATFORMS.md
@@ -403,9 +403,9 @@ jobs:
           application yet, so Windows shows "unknown publisher" on first run and macOS asks for a right-click → Open
           (or `xattr -d com.apple.quarantine`). These are the files this build produced:
 
-          - `TemcoPlatform-win32-x64-<version>.zip` — run `Temco Platform.exe` from the unpacked folder
+          - `T3000Builder-win32-x64-<version>.zip` — run `T3000 Builder.exe` from the unpacked folder
           - a Windows installer `.exe` — per-user install, no admin rights
-          - `temco-platform_<version>_amd64.deb` and `temco-platform-linux-x64-<version>.tar.gz`
+          - `t3000-builder_<version>_amd64.deb` and `t3000-builder-linux-x64-<version>.tar.gz`
           - `temco-mcp-<platform>.tar.gz` — the assistant's tool server, per platform; the application downloads
             and verifies the one for its own machine the first time the assistant needs it
 
@@ -417,7 +417,7 @@ jobs:
       - uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ needs.guard.outputs.tag }}
-          name: Temco Platform ${{ needs.guard.outputs.version }}
+          name: T3000 Builder ${{ needs.guard.outputs.version }}
           body_path: release/NOTES.md
           files: |
             release/*.exe

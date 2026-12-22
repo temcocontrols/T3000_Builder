@@ -75,7 +75,7 @@ With no page in front the screen is not guessed at: it goes to `<root>/.temco/ca
 
 ### Why reading the clipboard needed no change to the core
 
-The extension API reads the clipboard's **text** and not its image — `docs/temco-platform/ui/editor-design.md` §3 said so, and it is still true. But this application is Windows, and `System.Windows.Forms.Clipboard` reads the image with no native module and nothing installed: what Win+Shift+S, PrintScreen, Snipping Tool and every other capture tool leave behind. So the limit is a platform fact rather than a wall, and it costs one PowerShell child process per capture.
+The extension API reads the clipboard's **text** and not its image — `docs/t3000-builder/ui/editor-design.md` §3 said so, and it is still true. But this application is Windows, and `System.Windows.Forms.Clipboard` reads the image with no native module and nothing installed: what Win+Shift+S, PrintScreen, Snipping Tool and every other capture tool leave behind. So the limit is a platform fact rather than a wall, and it costs one PowerShell child process per capture.
 
 ## What is not built, and the decision it waits for
 

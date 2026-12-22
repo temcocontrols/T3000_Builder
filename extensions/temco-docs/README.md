@@ -1,6 +1,6 @@
 # temco-docs
 
-The documentation module of **Temco Platform**. It keeps a product's technical content — pages, registry, training — in step with the code that ships it, and it is what the AI module reads when it drafts an update.
+The documentation module of **T3000 Builder**. It keeps a product's technical content — pages, registry, training — in step with the code that ships it, and it is what the AI module reads when it drafts an update.
 
 The module is a built-in extension of the platform: it is compiled with all the other built-in extensions and ships inside the application. There is nothing to install and nothing to publish separately.
 
@@ -10,7 +10,7 @@ The module is a built-in extension of the platform: it is compiled with all the 
 
 | | |
 |---|---|
-| Repository | `temco-platform` |
+| Repository | `T3000_Builder` |
 | Folder | `extensions/temco-docs` |
 | Extension id | `temcocontrols.temco-docs` |
 | Command namespace | `temcoDocs.*` |
@@ -65,6 +65,6 @@ The platform's own documents live in the platform repository:
 
 | Document | Covers |
 |---|---|
-| [`docs/architecture/temco-platform-architecture.md`](../../docs/architecture/temco-platform-architecture.md) | the repositories, the layout, the shell, the entry points, the rules |
-| [`docs/architecture/naming.md`](../../docs/architecture/naming.md) | the ids this module uses, and why |
-| [`docs/modules/README.md`](../../docs/modules/README.md) | the module register, this module's contract, and how to add one |
+| [`docs/t3000-builder/README.md`](../../docs/t3000-builder/README.md) | the repositories, the layout, the shell, the entry points, the rules |
+| [`docs/t3000-builder/naming.md`](../../docs/t3000-builder/naming.md) | the ids this module uses, and why |
+| [`docs/t3000-builder/modules/README.md`](../../docs/t3000-builder/modules/README.md) | the module register, this module's contract, and how to add one |

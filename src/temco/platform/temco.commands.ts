@@ -1,5 +1,5 @@
 /*---------------------------------------------------------------------------------------------
- *  Temco Platform — the shell.
+ *  T3000 Builder — the shell.
  *  Licensed under the MIT License. See License.txt in the project root for license information.
  *--------------------------------------------------------------------------------------------*/
 

@@ -5,7 +5,7 @@
 
 // The rules the guide states, run as code.
 //
-// [getting-started.md](../docs/temco-platform/getting-started.md) tells a reader two things about where their work ends
+// [getting-started.md](../docs/t3000-builder/getting-started.md) tells a reader two things about where their work ends
 // up: a project is a folder named after it, inside the projects folder; and a build becomes the site's project named
 // after the folder it was written into, not after the page title someone may later correct. Both are one-line rules
 // that were each got wrong once — a project filed under the name as typed while removal looked for the slug, a clone
@@ -339,13 +339,13 @@ test('a page address is a path the site routes, never a fragment', () => {
 	assert.deepEqual(
 		[
 			repo.pageUrl('http://localhost:1025/', 't3000', '2026.01', 'control/inputs'),
-			repo.pageUrl('http://localhost:1025/', 'temco-platform', '1.0'),
+			repo.pageUrl('http://localhost:1025/', 't3000-builder', '1.0'),
 			repo.pageUrl('https://temcocontrols.github.io/temco-learn/', 't3000', '2026.01', 'index'),
 			repo.pageUrl('http://localhost:1025/')
 		],
 		[
 			'http://localhost:1025/t3000/2026.01/control/inputs',
-			'http://localhost:1025/temco-platform/1.0',
+			'http://localhost:1025/t3000-builder/1.0',
 			'https://temcocontrols.github.io/temco-learn/t3000/2026.01/index',
 			'http://localhost:1025/'
 		],

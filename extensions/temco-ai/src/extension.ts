@@ -1,6 +1,6 @@
 // The AI module's entry point.
 //
-// It is the sixth module of Temco Platform and it is *not* part of the documentation module: a local model is a
+// It is the sixth module of T3000 Builder and it is *not* part of the documentation module: a local model is a
 // thing the application runs, and the documentation is one of the things it can be pointed at. That is why this
 // is an extension of its own — it has its own container, its own page, its own settings and its own command
 // namespace, and it can be left out of an install without the documentation module noticing.

@@ -956,7 +956,7 @@ curl.exe -X POST http://127.0.0.1:7391/mcp -H "Content-Type: application/json" `
 ### 8.1 The process tree
 
 ```
-temco-platform.exe                    the window
+T3000 Builder.exe                     the window
  └─ extension host (Node, type: commonjs)
      ├─ llama-server                   ai/runtime.ts:144    one model, loopback HTTP
      └─ temco-mcp                      ai/server.ts         one per window, loopback HTTP, managed
@@ -1063,7 +1063,7 @@ export function registerToolServer(context: vscode.ExtensionContext): vscode.Dis
     provideMcpServerDefinitions: () => {
       const binary = serverBinary(context);
       return binary
-        ? [new vscode.McpStdioServerDefinition('Temco Platform Tools', binary, [], serverEnv(context), '1.0.0')]
+        ? [new vscode.McpStdioServerDefinition('T3000 Builder Tools', binary, [], serverEnv(context), '1.0.0')]
         : [];
     },
   });

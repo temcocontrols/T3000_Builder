@@ -8,7 +8,7 @@ One page for the whole system: what produces the documentation, what the site is
 
 **Temco Learn is the documentation site** — a Next.js application in Fluent UI that hosts the published documentation of every product and every version, with search, an "On this page" rail, downloads and an assistant.
 
-**Temco Platform is the center tool** that manages the sources: the page registry, the checks, the drafting, the review and the publishing.
+**T3000 Builder is the center tool** that manages the sources: the page registry, the checks, the drafting, the review and the publishing.
 
 Between the two sits **a content package**, and behind the package sits **a build engine**. DocFX is the default engine; another one may be used for a product that needs it. The site reads packages and never names an engine, which is what makes the engine replaceable.
 

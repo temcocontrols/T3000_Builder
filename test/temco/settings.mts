@@ -244,8 +244,8 @@ test('a startup panel that is not in the activity bar is refused rather than sto
 
 test('a brand name is trimmed and an accent is only accepted as a colour', async () => {
 	fresh();
-	await settings.applySetting(context, 'productName', '   Temco Platform   ');
-	assert.deepEqual(updates, [{ section: 'temcoWorkbench', key: 'branding.productName', value: 'Temco Platform' }]);
+	await settings.applySetting(context, 'productName', '   T3000 Builder   ');
+	assert.deepEqual(updates, [{ section: 'temcoWorkbench', key: 'branding.productName', value: 'T3000 Builder' }]);
 
 	updates = [];
 	await settings.applySetting(context, 'productName', '   ');

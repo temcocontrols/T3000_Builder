@@ -1,15 +1,15 @@
-# Temco Platform — documentation
+# T3000 Builder — documentation
 
 Two products, and a mock of the window they live in.
 
 | Folder | What it documents |
 |---|---|
-| [`temco-platform/`](temco-platform/README.md) | **Temco Platform** — the application: the shell, its modules, how it is built, and the rules that keep it that way |
+| [`t3000-builder/`](t3000-builder/README.md) | **T3000 Builder** — the application: the shell, its modules, how it is built, and the rules that keep it that way |
 | [`temco-learn/`](temco-learn/README.md) | **Temco Learn** — the published site: its stack, the catalog it reads, the downloads it serves, and the deploy |
 | [`mock/`](mock/README.md) | **The layout mock** — a static, interactive site that draws the whole window so a layout can be settled before the shell is changed |
 
-Read [`temco-platform/README.md`](temco-platform/README.md) when you are writing code.
-Read [`temco-platform/introduction.md`](temco-platform/introduction.md) when you are putting a project on the site — it is the place to start as a new user.
+Read [`t3000-builder/README.md`](t3000-builder/README.md) when you are writing code.
+Read [`t3000-builder/introduction.md`](t3000-builder/introduction.md) when you are putting a project on the site — it is the place to start as a new user.
 Read [`temco-learn/README.md`](temco-learn/README.md) when you are changing the site itself.
 Open [`mock/index.html`](mock/index.html) when you are arguing about the layout.
 
@@ -17,7 +17,7 @@ Open [`mock/index.html`](mock/index.html) when you are arguing about the layout.
 
 ```text
 docs/
-├─ temco-platform/
+├─ t3000-builder/
 │  ├─ README.md            the application: the shell, the modules, the build
 │  ├─ naming.md            ids, titles, settings and namespaces
 │  ├─ entry-points.md      the two seams where product code joins VS Code

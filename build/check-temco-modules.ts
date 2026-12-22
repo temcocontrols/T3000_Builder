@@ -10,7 +10,7 @@
 //      extension in the circle: VS Code reports the loop and activates none of them, so the application comes up
 //      with a sidebar that says nothing and a command palette missing most of its entries. The provider must be
 //      the one that is required — a consumer that is also a provider has to be split, or the second direction
-//      has to be a command (see `docs/temco-platform/modules/README.md`, "How two modules may talk").
+//      has to be a command (see `docs/t3000-builder/modules/README.md`, "How two modules may talk").
 //
 //   2. **A menu entry for a command nobody declares.** A view's menu, a welcome page's link, a submenu: a
 //      declared id that no manifest carries is a button that does nothing, or a menu that never appears. Menus

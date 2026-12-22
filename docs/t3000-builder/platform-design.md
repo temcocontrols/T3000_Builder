@@ -1,9 +1,9 @@
-# TEMCO Platform — Engineering Design (Revision 2)
+# T3000 Builder — Engineering Design (Revision 2)
 
 **Host: the VS Code fork. UI library: Fluent UI v9. Editor engine: ONLYOFFICE Docs.**
 
 Status: design for implementation. Written to be handed to a code generator.
-Target repository: `temcocontrols/temco-platform` (VS Code 1.144.0.0 fork, 12 `temco-*` extensions).
+Target repository: `temcocontrols/T3000_Builder` (VS Code 1.144.0.0 fork, 12 `temco-*` extensions).
 
 ---
 
@@ -37,7 +37,7 @@ Read in order. Do not generate UI before §2 (the two-register law) and §4 (the
 
 ## 1. Vision and principles
 
-**TEMCO Platform is an engineering operating system**: it holds documentation, hardware descriptions, firmware, programs, releases, and the knowledge derived from them, for products built and supported for ten or more years.
+**T3000 Builder is an engineering operating system**: it holds documentation, hardware descriptions, firmware, programs, releases, and the knowledge derived from them, for products built and supported for ten or more years.
 
 The user is a controls engineer at 2 a.m. with a T3000 that will not talk to a BACnet router. The product succeeds when that engineer finds the right page, sees the firmware version it applies to, and gets a file they can open.
 
@@ -1167,7 +1167,7 @@ Fluent v9 uses Griffel, which injects `<style>` at runtime. The webview CSP must
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
-│ TEMCO Platform   T3000 › Documentation › Commissioning              ─  □  ✕ │
+│ T3000 Builder    T3000 › Documentation › Commissioning              ─  □  ✕ │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │ ⌕  Search products, assets, firmware…                              ⌘K       │
 ├───┬──────────────────────────┬──────────────────────────────────────────────┤
@@ -1872,7 +1872,7 @@ The ONLYOFFICE canvas is cross-origin. We cannot assert on its DOM. We assert on
 ## 16. Repository shape and dependencies
 
 ```
-temco-platform/                     (VS Code 1.144.0.0 fork)
+T3000_Builder/                      (VS Code 1.144.0.0 fork)
   src/vs/…                          untouched
   extensions/
     temco-ui/                       ★ NEW: the design system
@@ -1939,7 +1939,7 @@ temco-platform/                     (VS Code 1.144.0.0 fork)
 - [ ] No `--vscode-*` variable is used to colour a Fluent surface directly (the bridge does it).
 - [ ] Document server down produces §4.10 states, verified by hand.
 - [ ] The extension packs and installs as a VSIX; the document server address is configured, never bundled.
-- [ ] `docs/temco-platform/modules/temco-docs/extension-design.md` updated with what was actually built.
+- [ ] `docs/t3000-builder/modules/temco-docs/extension-design.md` updated with what was actually built.
 
 ### 18.2 Decisions still open (recommendation in brackets)
 
@@ -1957,7 +1957,7 @@ temco-platform/                     (VS Code 1.144.0.0 fork)
 
 The brief is §23, at the end of this document, so it can name the feature under construction.
 
-> Build TEMCO Platform inside the existing VS Code fork. The shell is VS Code and must not be touched; every screen we own is a webview built with React 19 and Fluent UI v9 from `extensions/temco-ui`, themed by bridging `--vscode-*` variables into a Fluent theme. Office documents are edited by ONLYOFFICE, behind a pluggable `OfficeTransport`: either a Document Server embedded as a single cross-origin iframe (JWT-signed config, `key` derived from `(assetId, revision, options)`, short-lived signed content URL, save callback that writes an immutable revision), or a fully embedded build with static `web-apps` plus `x2t.wasm` where conversion happens in-process and no server exists at all. Markdown has two hosts — a Fluent editor by default, the same Office host when the asset remembers that choice in `preferredHost` — resolved by `explicit override → preferredHost → setting → format priority`. The domain is five concepts — Product, Asset, Editor Host, Publication, Knowledge — and no sixth noun may appear. Every save is a revision; nothing edits in place; nothing ever shows a blank iframe.
+> Build T3000 Builder inside the existing VS Code fork. The shell is VS Code and must not be touched; every screen we own is a webview built with React 19 and Fluent UI v9 from `extensions/temco-ui`, themed by bridging `--vscode-*` variables into a Fluent theme. Office documents are edited by ONLYOFFICE, behind a pluggable `OfficeTransport`: either a Document Server embedded as a single cross-origin iframe (JWT-signed config, `key` derived from `(assetId, revision, options)`, short-lived signed content URL, save callback that writes an immutable revision), or a fully embedded build with static `web-apps` plus `x2t.wasm` where conversion happens in-process and no server exists at all. Markdown has two hosts — a Fluent editor by default, the same Office host when the asset remembers that choice in `preferredHost` — resolved by `explicit override → preferredHost → setting → format priority`. The domain is five concepts — Product, Asset, Editor Host, Publication, Knowledge — and no sixth noun may appear. Every save is a revision; nothing edits in place; nothing ever shows a blank iframe.
 
 ---
 
@@ -2133,5 +2133,5 @@ as a workflow (`.github/workflows/docs-propose.yml`) but has not yet run against
 
 ## 23. One-paragraph brief for the generator
 
-> Build TEMCO Platform inside the existing VS Code fork. The shell is VS Code and must not be touched; every screen we own is a webview built with React 19 and Fluent UI v9 from `extensions/temco-ui`, themed by bridging `--vscode-*` variables into a Fluent theme. Office documents are edited by ONLYOFFICE, behind a pluggable `OfficeTransport`: either a Document Server embedded as a single cross-origin iframe (JWT-signed config, `key` derived from `(assetId, revision, options)`, short-lived signed content URL, save callback that writes an immutable revision), or a fully embedded build with static `web-apps` plus `x2t.wasm` where conversion happens in-process and no server exists at all. Markdown has two hosts — a Fluent editor by default, the same Office host when the asset remembers that choice in `preferredHost` — resolved by `explicit override → preferredHost → setting → format priority`. **The feature under construction is documents (§22): a markdown editor where a screenshot goes from clipboard to annotated and inserted in one keystroke, every image is an attachment with a caption and a version it depicts, and version changes arrive as proposals from CI that a person approves.** The domain is five concepts — Product, Asset, Editor Host, Publication, Knowledge — and no sixth noun may appear. Every save is a revision; nothing edits in place; nothing ever shows a blank iframe.
+> Build T3000 Builder inside the existing VS Code fork. The shell is VS Code and must not be touched; every screen we own is a webview built with React 19 and Fluent UI v9 from `extensions/temco-ui`, themed by bridging `--vscode-*` variables into a Fluent theme. Office documents are edited by ONLYOFFICE, behind a pluggable `OfficeTransport`: either a Document Server embedded as a single cross-origin iframe (JWT-signed config, `key` derived from `(assetId, revision, options)`, short-lived signed content URL, save callback that writes an immutable revision), or a fully embedded build with static `web-apps` plus `x2t.wasm` where conversion happens in-process and no server exists at all. Markdown has two hosts — a Fluent editor by default, the same Office host when the asset remembers that choice in `preferredHost` — resolved by `explicit override → preferredHost → setting → format priority`. **The feature under construction is documents (§22): a markdown editor where a screenshot goes from clipboard to annotated and inserted in one keystroke, every image is an attachment with a caption and a version it depicts, and version changes arrive as proposals from CI that a person approves.** The domain is five concepts — Product, Asset, Editor Host, Publication, Knowledge — and no sixth noun may appear. Every save is a revision; nothing edits in place; nothing ever shows a blank iframe.
 

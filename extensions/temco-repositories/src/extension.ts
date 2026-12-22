@@ -380,7 +380,7 @@ let response: Response;
 try {
 response = await fetch('https://api.github.com/rate_limit', {
 headers: {
-'user-agent': 'temco-platform',
+'user-agent': 't3000-builder',
 accept: 'application/vnd.github+json',
 ...(token === undefined ? {} : { authorization: `Bearer ${token}` }),
 },

@@ -1,6 +1,6 @@
 # The front page — the Azure portal's palette and scale
 
-**Status: implemented, corrected after review.** The page is the **platform description** — titled `Temco Platform`, with no breadcrumb — in the **Azure portal's own palette and type scale** (24px page title, 18px section, 14px card, 13px text; `#0078d4` blue, `#1f2327` ink, `#faf9f8` page, `#edebe9` hairline), not the marketing scale of §2. The rules are in `extensions/temco-ui/media/page.css`; the markup in `extensions/temco-ui/src/components.ts`.
+**Status: implemented, corrected after review.** The page is the **platform description** — titled `T3000 Builder`, with no breadcrumb — in the **Azure portal's own palette and type scale** (24px page title, 18px section, 14px card, 13px text; `#0078d4` blue, `#1f2327` ink, `#faf9f8` page, `#edebe9` hairline), not the marketing scale of §2. The rules are in `extensions/temco-ui/media/page.css`; the markup in `extensions/temco-ui/src/components.ts`.
 
 ---
 
@@ -124,7 +124,7 @@ Font family: the workbench font in the app (as now), with **Segoe UI** named fir
 
 ```
 ┌────────────────────────────────────────────────────────────────────────────────┐
-│  Temco Platform › Documentation                                   12px #707070 │
+│  T3000 Builder › Documentation                                    12px #707070 │
 │                                                                                │
 │  Documentation                                                    40/52  600    │
 │  Write the pages of a product, draft them from the code that runs it, and      │
@@ -184,7 +184,7 @@ Notes on the drawing:
 
 ```
 ┌────────────────────────────────────────────────────────────────────────────────┐
-│  Temco Platform › Documentation                                   12px #adadad │
+│  T3000 Builder › Documentation                                    12px #adadad │
 │  Documentation                                                    40/52  #fff  │
 │  Write the pages of a product…                                    16/22  #d6d6d6│
 │  ┌──────────────────────────────────────────┐    ( Create a project )           │
@@ -244,7 +244,7 @@ Because the translator exists, the design has to say where it appears — backgr
 
   a translated page (guide/wiring.de.md)
   ┌────────────────────────────────────────────────────────────────────┐
-  │  ▣ German · written from temco-platform@3f2a1c       12px #616161  │
+  │  ▣ German · written from t3000-builder@3f2a1c       12px #616161  │
   └────────────────────────────────────────────────────────────────────┘
      #f5f5f5 bar, 8px, inside the page's own top — it is not a callout
 ```
@@ -257,7 +257,7 @@ Translate is a **chip and one bar**, never a banner: a banner would make every p
 
 | where | words |
 |---|---|
-| breadcrumb | `Temco Platform › Documentation` |
+| breadcrumb | `T3000 Builder › Documentation` |
 | H1 | **Documentation** |
 | intro | Write the pages of a product, draft them from the code that runs it, and publish a site a customer can open. |
 | field | `Find a page, a file or a command` · `Ctrl P` |
@@ -281,7 +281,7 @@ Translate is a **chip and one bar**, never a banner: a banner would make every p
 | 3 | `extensions/temco-workbench/src/helpPages.ts` | Welcome rebuilt to §3 and §8 |
 | 4 | `extensions/temco-docs/src/docsPages.ts`, `dashboard.ts` | title 32/40, figures strip, one callout where it earns it |
 | 5 | `check-components.mts` | the gradient ban becomes "exactly one sanctioned wash, on `.az-wash`, brand tint → transparent"; the rest of the checks stay |
-| 6 | `docs/temco-platform/ui/shell-v2.md` §10 | replaced by this document once approved |
+| 6 | `docs/t3000-builder/ui/shell-v2.md` §10 | replaced by this document once approved |
 
 Risk: low — it is CSS plus one page's markup. Everything else on the page (`kpi`, `section`, feeds, tables) keeps its
 current markup and only changes clothes.

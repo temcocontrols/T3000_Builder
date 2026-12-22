@@ -51,8 +51,8 @@ const ILLUSTRATIVE = [
 /** The pages written to be followed. Their ids are promises; the rest of `docs/` is design prose. */
 const FOLLOWED = [
 	join(docs, 'README.md'),
-	join(docs, 'temco-platform', 'README.md'),
-	join(docs, 'temco-platform', 'introduction.md'),
+	join(docs, 't3000-builder', 'README.md'),
+	join(docs, 't3000-builder', 'introduction.md'),
 	join(docs, 'temco-learn', 'README.md')
 ];
 
@@ -297,7 +297,7 @@ const TEETH: { rule: string; lines: string[] }[] = [
 const group = suite();
 
 // The guide the rules are pointed at for the tooth tests: a real path, so link resolution behaves as it does in practice.
-const guide = join(docs, 'temco-platform', 'introduction.md');
+const guide = join(docs, 't3000-builder', 'introduction.md');
 
 for (const one of TEETH) {
 	group.test(`the rule “${one.rule}” catches a document that breaks it`, () => {

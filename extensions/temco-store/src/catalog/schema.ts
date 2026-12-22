@@ -3,7 +3,7 @@
 // Versioned, because the platform's memory outlives any one build of it: a schema bump is a migration, and a
 // database written by a newer version is refused in words rather than half-read.
 //
-// One table per idea — see `docs/temco-platform/catalog.md`. Nothing here is derived at read time from the network:
+// One table per idea — see `docs/t3000-builder/catalog.md`. Nothing here is derived at read time from the network:
 // a row is written by a scan and read by a view.
 
 export const SCHEMA_VERSION = 7;

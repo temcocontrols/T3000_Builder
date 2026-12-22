@@ -1,5 +1,5 @@
 /*---------------------------------------------------------------------------------------------
- *  Temco Platform — the shell.
+ *  T3000 Builder — the shell.
  *  Licensed under the MIT License. See License.txt in the project root for license information.
  *--------------------------------------------------------------------------------------------*/
 
@@ -7,7 +7,7 @@
 //
 // `src/vs/workbench/workbench.desktop.main.ts` imports this file and nothing else of Temco's.
 // Every part below registers itself on import, the way VS Code's own contributions do, so this
-// file stays a list and never grows a body. See `docs/temco-platform/README.md`.
+// file stays a list and never grows a body. See `docs/t3000-builder/README.md`.
 
 import './services/temco.identity.js';
 import './branding/temco.branding.js';

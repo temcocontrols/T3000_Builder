@@ -53,7 +53,7 @@
 			var body =
 				'<div class="learn-hero learn-hero--flush">' +
 				'<div class="learn-hero__inner">' +
-				'<div class="row" style="gap:10px;margin-bottom:10px">' + ui.badge('Temco Platform', 'accent') + '<span class="cell-muted" style="font-size:12px">1.143.0 · this profile</span></div>' +
+				'<div class="row" style="gap:10px;margin-bottom:10px">' + ui.badge('T3000 Builder', 'accent') + '<span class="cell-muted" style="font-size:12px">1.143.0 · this profile</span></div>' +
 				'<h1 class="learn-hero__title">Documentation, read and written in one window</h1>' +
 				'<p class="learn-hero__desc">A project holds the pages of a product, the sources they are written from, and the artifacts a build produces. Start with what you came to do.</p>' +
 				'</div>' +
@@ -316,7 +316,7 @@
 				ui.pageHead({
 					title: 'About',
 					icon: 'info',
-					desc: 'Temco Platform 1.143.0 — the window, the modules that ship with it, and the versions of what it depends on.',
+					desc: 'T3000 Builder 1.143.0 — the window, the modules that ship with it, and the versions of what it depends on.',
 					actions: ui.button('Check for Updates', { icon: 'refresh', action: 'check-updates' })
 				}) +
 				ui.tiles([

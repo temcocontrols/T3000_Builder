@@ -112,7 +112,7 @@ export async function runAgent(
     {
       role: 'system',
       content:
-        'You are the Temco Platform assistant. When a question can be answered from a tool, call the tool; do not guess a value a tool can read. Answer in words once you have what you need.',
+        'You are the T3000 Builder assistant. When a question can be answered from a tool, call the tool; do not guess a value a tool can read. Answer in words once you have what you need.',
     },
     ...messages,
   ];

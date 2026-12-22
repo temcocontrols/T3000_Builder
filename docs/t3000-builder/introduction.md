@@ -1,10 +1,10 @@
 # Platform introduction
 
-**Temco Platform is the application Temco Controls writes its product documentation in.** Each product's pages live in a **project** — one folder on your own disk — and the application builds that folder into a website, a printable PDF and a Windows help file. Publishing puts the website on **Temco Learn**, the site readers open at `https://temcocontrols.github.io/temco-learn/`.
+**T3000 Builder is the application Temco Controls writes its product documentation in.** Each product's pages live in a **project** — one folder on your own disk — and the application builds that folder into a website, a printable PDF and a Windows help file. Publishing puts the website on **Temco Learn**, the site readers open at `https://temcocontrols.github.io/temco-learn/`.
 
-![Temco Platform, the application you write in: a project's pages listed on the left, the page you picked open in the middle.](media/publishing/00-temco-platform.png)
+![T3000 Builder, the application you write in: a project's pages listed on the left, the page you picked open in the middle.](media/publishing/00-t3000-builder.png)
 
-**Temco Platform** creates the project, writes and reviews the pages, runs the build, and publishes the result to Temco Learn.
+**T3000 Builder** creates the project, writes and reviews the pages, runs the build, and publishes the result to Temco Learn.
 
 ![Temco Learn in a browser, on a product's documentation page: the reading menu beside the page, and the version selector with its download menu at the top.](media/publishing/01-temco-learn.png)
 
@@ -14,14 +14,14 @@ This guide takes one product, T3000, from an empty folder to a live page in eigh
 
 ## The application and the site
 
-Temco Platform and Temco Learn are two halves of one idea, and they meet in a single place: a copy of a project's build.
+T3000 Builder and Temco Learn are two halves of one idea, and they meet in a single place: a copy of a project's build.
 
 ```text
-you, writing          Temco Platform              the site clone            Temco Learn
+you, writing          T3000 Builder               the site clone            Temco Learn
 a page          →      builds and publishes  →     one commit on main   →    what a reader opens
 ```
 
-**In the application**, a project is one folder of Markdown. It starts empty, from a template, or from something that already exists — a folder, a repository, a document. Three features carry it to a published build: **#1 Home** creates it, **#2 Documentation** writes the pages and runs the build, and **#4 Temco Learn** makes the downloads and publishes the result. The fourth, **#3 Repositories**, is for documenting code: it lists the sources a project can read — a repository, a folder, a document — and reads one into the catalog, so a draft can be written from a file of it. [Part 1](#part-1--temco-platform-the-application) takes each feature in turn; the [appendix](#appendix--every-control-and-its-command) names the buttons.
+**In the application**, a project is one folder of Markdown. It starts empty, from a template, or from something that already exists — a folder, a repository, a document. Three features carry it to a published build: **#1 Home** creates it, **#2 Documentation** writes the pages and runs the build, and **#4 Temco Learn** makes the downloads and publishes the result. The fourth, **#3 Repositories**, is for documenting code: it lists the sources a project can read — a repository, a folder, a document — and reads one into the catalog, so a draft can be written from a file of it. [Part 1](#part-1--t3000-builder-the-application) takes each feature in turn; the [appendix](#appendix--every-control-and-its-command) names the buttons.
 
 **On the site**, a reader moves down five levels — the home page, a section, a project, a version, the page. One catalog writes all five, so a page you publish appears at every level at once, and a version you add never overwrites the one before it. [Part 2](#part-2--temco-learn-the-site) shows what each level holds.
 
@@ -31,7 +31,7 @@ a page          →      builds and publishes  →     one commit on main   → 
 
 | Section | The question it answers |
 |---|---|
-| [Part 1 — Temco Platform](#part-1--temco-platform-the-application) | What is in the application, and what does each of the eight features do? |
+| [Part 1 — T3000 Builder](#part-1--t3000-builder-the-application) | What is in the application, and what does each of the eight features do? |
 | [Part 2 — Temco Learn](#part-2--temco-learn-the-site) | What does a reader see on the site, from the address down to one page? |
 | [Part 3 — The walk](#part-3--the-walk-step-by-step) | How does one project go from an empty folder to a live page? |
 | [Part 4 — Temco Editor](#part-4--temco-editor) | How do I write, format and check a page? |
@@ -40,9 +40,9 @@ a page          →      builds and publishes  →     one commit on main   → 
 
 A command id in brackets (`temcoDocs.buildSite`) is what the Command Palette (`Ctrl+Shift+P`) runs when the button it belongs to is greyed out, and `~` is your home folder.
 
-## Part 1 — Temco Platform, the application
+## Part 1 — T3000 Builder, the application
 
-Temco Platform has eight features, the eight you see down the activity bar on the left.
+T3000 Builder has eight features, the eight you see down the activity bar on the left.
 
 | # | Feature | In a word |
 |---|---|---|

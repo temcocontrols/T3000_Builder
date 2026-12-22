@@ -1,6 +1,6 @@
 # The application: shell, screens and flow
 
-The record of the agreed shape of Temco Platform as an application — the regions of the window, the screens, the way one
+The record of the agreed shape of T3000 Builder as an application — the regions of the window, the screens, the way one
 leads to the next, and the two rules the design is built on. It is the design of record: a surface that disagrees with it
 is either a bug or a proposal to change this file.
 

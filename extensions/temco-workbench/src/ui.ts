@@ -143,7 +143,7 @@ export const isOurViewType = ui.isOurViewType;
 /** The name this profile draws for itself — the Branding page's own row, or the build's name when it is unset. */
 export function productName(): string {
 	const name = vscode.workspace.getConfiguration('temcoWorkbench').get<string>('branding.productName', '').trim();
-	return name.length > 0 ? name : 'Temco Platform';
+	return name.length > 0 ? name : 'T3000 Builder';
 }
 
 /** The editor column every page of ours opens in. */

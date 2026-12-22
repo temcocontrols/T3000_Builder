@@ -9,7 +9,7 @@ The platform's own memory. One SQLite file per window: what was read, what a pro
 | State | active |
 | Container | none — it has one command and no view |
 | Settings | none |
-| Register | [`docs/temco-platform/modules/README.md`](../../docs/temco-platform/modules/README.md) |
+| Register | [`docs/t3000-builder/modules/README.md`](../../docs/t3000-builder/modules/README.md) |
 
 ## What it owns
 

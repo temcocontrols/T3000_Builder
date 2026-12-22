@@ -4,7 +4,7 @@
 // field, so a curated title, order, ship flag, keyword or help id is never recomputed by a run. Everything nobody
 // curated is derived — the title from the first "#", the area and chapter from the path, the order from 10, 20, 30.
 //
-// Temco Platform offers this as "Run the generator"; on its own it is `npm run docs:registry`.
+// T3000 Builder offers this as "Run the generator"; on its own it is `npm run docs:registry`.
 
 import { mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative, sep } from 'node:path';

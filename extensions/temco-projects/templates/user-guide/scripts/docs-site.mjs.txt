@@ -9,7 +9,7 @@
 // front matter, and `order` is one number for the whole manual, so a chapter can fall between two pages of its parent —
 // which is where the manual puts it.
 //
-// Temco Platform's Build Center runs this as the `docs:site` script and judges it by the files it leaves behind.
+// T3000 Builder's Build Center runs this as the `docs:site` script and judges it by the files it leaves behind.
 
 import { cpSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';

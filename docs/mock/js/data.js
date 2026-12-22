@@ -946,7 +946,7 @@
 			{ name: 'Write a BACnet integration', level: 'Advanced', steps: 11, minutes: 210, desc: 'Objects, services, alarms and trend logs across vendors.', outline: ['Map objects to points', 'Read a foreign device', 'Route alarms to the platform'] }
 		],
 
-		/* The module register, as `docs/temco-platform/modules/README.md` states it: seven active modules
+		/* The module register, as `docs/t3000-builder/modules/README.md` states it: seven active modules
 		   that ship with the platform, and four reserved ones whose folders hold a README only. A module
 		   is never installed, removed or updated from the window. */
 		modules: [

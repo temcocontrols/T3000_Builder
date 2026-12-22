@@ -54,7 +54,7 @@ export interface HeroSearch {
 }
 
 export interface HeroOptions {
-	/** `Temco Platform › Documentation`, above the title. */
+	/** `T3000 Builder › Documentation`, above the title. */
 	crumbs?: string;
 	/** A line above the title, when there is no breadcrumb. */
 	eyebrow?: string;

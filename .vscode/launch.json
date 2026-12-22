@@ -4,7 +4,7 @@
 		{
 			"type": "extensionHost",
 			"request": "launch",
-			"name": "Temco Platform",
+			"name": "T3000 Builder",
 			"runtimeExecutable": "${execPath}",
 			"args": [
 				// No `--extensionDevelopmentPath` here on purpose: the `temco-*` modules live in this repository's

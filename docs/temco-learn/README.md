@@ -1,11 +1,11 @@
 # Temco Learn — the published site
 
-**What it is.** The website readers open: `https://temcocontrols.github.io/temco-learn/`. Static and read-only — no authoring, no drafts, no editing. A project's documentation is written in [Temco Platform](../temco-platform/README.md); this repository serves the result.
+**What it is.** The website readers open: `https://temcocontrols.github.io/temco-learn/`. Static and read-only — no authoring, no drafts, no editing. A project's documentation is written in [T3000 Builder](../t3000-builder/README.md); this repository serves the result.
 
 **How it relates.** One direction only: the platform builds a project and imports that build here; nothing is ever written back to a project's sources.
 
 ```text
-Temco Platform      pages → build → Add a Build → Make the Downloads → Publish
+T3000 Builder        pages → build → Add a Build → Make the Downloads → Publish
 Temco Learn         catalog → guard → build → deploy
 ```
 
@@ -17,7 +17,7 @@ Temco Learn         catalog → guard → build → deploy
 | **Publish** | the platform, in this clone | one commit and a push to `main` |
 | `catalog` → `guard` → `build:fast` | this repository's CI | `public/catalog.json` it then deploys as `dist/` |
 
-The full path, from an empty folder to a live page, is [introduction.md](../temco-platform/introduction.md). It is its own repository (`temcocontrols/temco-learn`), cloned to `~/temco/temco-learn` unless `temcoLearn.siteRepo` says otherwise — the application is a client of that checkout, not its owner.
+The full path, from an empty folder to a live page, is [introduction.md](../t3000-builder/introduction.md). It is its own repository (`temcocontrols/temco-learn`), cloned to `~/temco/temco-learn` unless `temcoLearn.siteRepo` says otherwise — the application is a client of that checkout, not its owner.
 
 ## Stack
 
@@ -57,7 +57,7 @@ temco-learn/
 3. `npm run catalog` turns both kinds of page into one version in one reading order, and rewrites `public/catalog.json`, `public/content/` and the download bundles.
 4. `npm run pdf` prints the PDFs and mirrors them into `public/pdf/`; `npm run chm` compiles the help files and writes `public/download/manifest.json`.
 
-Committing the imports is deliberate: reviewable, free to host, and simple to roll back. The whole path, from an empty folder to a live page, is [introduction.md](../temco-platform/introduction.md).
+Committing the imports is deliberate: reviewable, free to host, and simple to roll back. The whole path, from an empty folder to a live page, is [introduction.md](../t3000-builder/introduction.md).
 
 ## What the deploy does
 
@@ -72,6 +72,6 @@ Locally: `npm run build:fast`, then `npm run serve -- --port 1025`.
 
 ## Not here
 
-- No authoring, drafts, review or editing — that is Temco Platform's work.
+- No authoring, drafts, review or editing — that is T3000 Builder's work.
 - No second copy of a project's sources: what arrives is the build, not the repository.
 - Nothing is ever written back to a project's repository.
