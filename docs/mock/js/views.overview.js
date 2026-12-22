@@ -79,7 +79,7 @@
 				'<div class="mt-24 grid grid--3">' +
 				ui.card({ title: 'Devices', icon: 'chip', desc: '31 of 34 controllers are answering. T3-22I has been silent for two hours.', actions: ui.button('Open', { kind: 'ghost', small: true, open: 'devices/all' }), body: ui.barRow(91, '31/34', 'ok') }) +
 				ui.card({ title: 'Knowledge', icon: 'book', desc: '1,254 pages across 8 areas. 341 pages have never been reviewed.', actions: ui.button('Open', { kind: 'ghost', small: true, open: 'docs/knowledge' }), body: ui.barRow(73, '73%', undefined) }) +
-				ui.card({ title: 'Temco Learn', icon: 'graduation', desc: 'Version 12.9 is live. 13.0 publishes when the build finishes.', actions: ui.button('Open', { kind: 'ghost', small: true, open: 'learn/home' }), body: ui.barRow(100, 'Live', 'ok') }) +
+				ui.card({ title: 'T3000 Help', icon: 'graduation', desc: 'Version 12.9 is live. 13.0 publishes when the build finishes.', actions: ui.button('Open', { kind: 'ghost', small: true, open: 'learn/home' }), body: ui.barRow(100, 'Live', 'ok') }) +
 				'</div>';
 
 			return ui.view(body);
@@ -479,7 +479,7 @@
 						'<div><div class="settings-strip__label">Owner</div><div class="settings-strip__value">Derek</div></div>' +
 						'<div><div class="settings-strip__label">Working Folder</div><div class="settings-strip__value cell-mono">~/Temco</div></div>' +
 						'<div><div class="settings-strip__label">Default Branch</div><div class="settings-strip__value cell-mono">main</div></div>' +
-						'<div><div class="settings-strip__label">Publishes To</div><div class="settings-strip__value">Temco Learn · /t3000/</div></div>' +
+						'<div><div class="settings-strip__label">Publishes To</div><div class="settings-strip__value">T3000 Help · /t3000/</div></div>' +
 						'</div>'
 				}) +
 				'</div>';

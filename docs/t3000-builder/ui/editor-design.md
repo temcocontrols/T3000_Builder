@@ -5,7 +5,7 @@ review happens. It is written the same week its first step was built, so it sepa
 proposed, and it puts the one decision that is not mine in front of the person who has to make it.
 
 The content rules are not here. Registry schema, link forms, media rules, review flow and publishing belong to
-`design/temco-learn/`, which stays the source of truth; this document only says how the desktop application
+`design/t3000-help/`, which stays the source of truth; this document only says how the desktop application
 implements them.
 
 ---

@@ -1,7 +1,7 @@
 /* The General page's own additions, on top of the kit's page vocabulary.
  *
  * `main.tsx` imports `temco-ui`'s `media/page.css` beside this file: the wash, the section heading, the entry row and the
- * buttons — and the page's margins — are the same rules Temco Learn's Overview page is drawn by. What is here is only the
+ * buttons — and the page's margins — are the same rules T3000 Help's Overview page is drawn by. What is here is only the
  * part that page supplies itself (the brand rule before a section title, the facts band, the foot of a block) and the one
  * thing a settings row adds: a slot for its control, at the size a row can carry. */
 

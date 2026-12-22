@@ -151,7 +151,7 @@
 		},
 		{
 			id: 'learn',
-			label: 'Temco Learn',
+			label: 'T3000 Help',
 			icon: 'graduation',
 			defaultView: 'learn/home',
 			sections: [
@@ -411,7 +411,7 @@
 		workspaces: [
 			{ id: 't3000', name: 'T3000', path: '~/Temco/t3000', desc: 'Building automation controller platform', projects: 5, sources: 14, devices: 6, updated: '12 minutes ago', active: true, tone: 'accent' },
 			{ id: 't3-bacnet', name: 'T3-BACnet', path: '~/Temco/t3-bacnet', desc: 'BACnet stack and object model', projects: 3, sources: 9, devices: 12, updated: '2 hours ago' },
-			{ id: 'temco-learn', name: 'Temco Learn', path: '~/Temco/temco-learn', desc: 'Published documentation site', projects: 2, sources: 6, devices: 0, updated: 'yesterday' },
+			{ id: 'temco-learn', name: 'T3000 Help', path: '~/temco/T3000_Help', desc: 'Published documentation site', projects: 2, sources: 6, devices: 0, updated: 'yesterday' },
 			{ id: 'legacy', name: 'Legacy Products', path: '~/Temco/legacy', desc: 'T3-8R, T3-22I, T3-LB archives', projects: 4, sources: 11, devices: 8, updated: '4 days ago' }
 		],
 
@@ -438,11 +438,11 @@
 			{ n: '03', name: 'Review', meta: '17 waiting', view: 'docs/review', current: true },
 			{ n: '04', name: 'Build', meta: '4 targets', view: 'docs/builds', current: false },
 			{ n: '05', name: 'Publish', meta: '13.0 ready', view: 'docs/releases', current: false },
-			{ n: '06', name: 'Temco Learn', meta: 'live', view: 'learn/home', current: false }
+			{ n: '06', name: 'T3000 Help', meta: 'live', view: 'learn/home', current: false }
 		],
 
 		activity: [
-			{ module: 'Documentation', icon: 'check', tone: 'ok', title: 'Release 13.0 published to Temco Learn', sub: 't3000 · 1,254 pages', when: 'Just now' },
+			{ module: 'Documentation', icon: 'check', tone: 'ok', title: 'Release 13.0 published to T3000 Help', sub: 't3000 · 1,254 pages', when: 'Just now' },
 			{ module: 'AI', icon: 'sparkle', tone: 'accent', title: 'AI drafted 8 page updates', sub: 'Data Points API · waiting for review', when: '26 min ago' },
 			{ module: 'Documentation', icon: 'repo', tone: 'info', title: 'Source t3000webview read', sub: '412 files · 3 new pages found', when: '1 hr ago' },
 			{ module: 'Devices', icon: 'alert', tone: 'warn', title: 'T3-22I stopped reporting', sub: 'Device health', when: '2 hr ago' }
@@ -496,7 +496,7 @@
 		repositories: [
 			{ name: 't3000webview', remote: 'github.com/temcocontrols/t3000webview', temco: true, branch: 'main', branches: 4, branchNames: ['main', 't3000', 'release/13.0', 'feature/web-ui'], head: '4de5eda', docs: 'docs/help', state: 'Cloned', tone: 'ok', files: 412, pages: 138, size: '48 MB', read: '1 hour ago', owner: 'Derek', scripts: [{ name: 'docs:registry', note: 'writes docs/help/registry.json' }, { name: 'docs:build', note: 'builds the site into .temco/build' }, { name: 'docs:check', note: 'structural checks, no writes' }] },
 			{ name: 't3000-esp', remote: 'github.com/temcocontrols/t3000-esp', temco: true, branch: 'main', branches: 2, branchNames: ['main', 'feature/ota'], head: 'c41f002', docs: 'docs', state: 'Cloned', tone: 'ok', files: 268, pages: 64, size: '22 MB', read: '3 hours ago', owner: 'Mei', scripts: [{ name: 'docs:read', note: 'writes docs/index.json' }] },
-			{ name: 'temco-learn', remote: 'github.com/temcocontrols/temco-learn', temco: true, branch: 'main', branches: 3, branchNames: [], head: '—', docs: 'content', state: 'Not cloned', tone: 'neutral', files: 0, pages: 0, size: '—', read: 'never', owner: '—', scripts: [] },
+			{ name: 'T3000_Help', remote: 'github.com/temcocontrols/T3000_Help', temco: true, branch: 'main', branches: 3, branchNames: [], head: '—', docs: 'content', state: 'Not cloned', tone: 'neutral', files: 0, pages: 0, size: '—', read: 'never', owner: '—', scripts: [] },
 			{ name: 'bacnet-stack', remote: 'github.com/bacnet-stack/bacnet-stack', temco: false, branch: 'v1.4', branches: 4, branchNames: ['v1.4', 'master', 'release/1.3', 'feature/sc'], head: '9b21c04', docs: 'doc', state: 'Cloned', tone: 'ok', files: 1204, pages: 52, size: '96 MB', read: 'yesterday', owner: 'Ana', scripts: [] },
 		],
 

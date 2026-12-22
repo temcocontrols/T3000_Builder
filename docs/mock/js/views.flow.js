@@ -276,7 +276,7 @@
 					label: 'Outputs',
 					render: function (s) {
 						var targets = [
-							{ value: 'website', label: 'Website', sub: 'Static pages for Temco Learn' },
+							{ value: 'website', label: 'Website', sub: 'Static pages for T3000 Help' },
 							{ value: 'pdf', label: 'PDF', sub: 'One document, printed layout' },
 							{ value: 'help', label: 'Offline help', sub: 'CHM · needs the help compiler' },
 							{ value: 'search', label: 'Search index', sub: 'lunr index for the site' },
@@ -440,7 +440,7 @@
 			eyebrow: 'Documentation · 13.0',
 			/* The preflight lists every target and every open problem, which needs the width. */
 			wide: true,
-			desc: 'Publishing copies the built artifacts to Temco Learn and freezes this version of the pages. It is the last thing that happens to a version, not the first thing you can undo.',
+			desc: 'Publishing copies the built artifacts to T3000 Help and freezes this version of the pages. It is the last thing that happens to a version, not the first thing you can undo.',
 			finishLabel: 'Publish 13.0',
 			defaults: {
 				version: '13.0',
@@ -604,7 +604,7 @@
 					data.releases[0].artifacts = 'Website · PDF · CHM · ZIP';
 				}
 				return {
-					toast: '13.0 published to Temco Learn.',
+					toast: '13.0 published to T3000 Help.',
 					open: 'docs/releases'
 				};
 			}
@@ -813,7 +813,7 @@
 					render: function (s) {
 						var modules = [
 							{ value: 'docs', label: 'Documentation', sub: 'projects, sources, pages, builds' },
-							{ value: 'learn', label: 'Temco Learn', sub: 'the published site' },
+							{ value: 'learn', label: 'T3000 Help', sub: 'the published site' },
 							{ value: 'ai', label: 'AI Hub', sub: 'local models and drafts' },
 							{ value: 'devices', label: 'Devices', sub: 'fleet, firmware, health' },
 							{ value: 'io', label: 'I/O Studio', sub: 'points and mapping' },

@@ -1,7 +1,7 @@
 # Temco Docs — documentation
 
 This folder documents the **Temco Docs module** (`extensions/temco-docs`): what it does, how it is built, what it
-assumes, and where it is going. The platform-wide design is [design/temco-learn/](../../../temco-learn/design/README.md).
+assumes, and where it is going. The platform-wide design is [design/t3000-help/](../../../t3000-help/design/README.md).
 
 The product documentation itself is not here: the pages and the registry live in the product repositories,
 because that is where the content has to be.
@@ -16,7 +16,7 @@ because that is where the content has to be.
 | [`app-flow.md`](../../ui/app-flow.md) | you work on the left toolbar, a panel, or where a row leads: the four containers, what each view asks, and the page behind every row |
 | [`authoring-flow.md`](../../ui/authoring-flow.md) | you work on screenshots, the side bar, or when a page must be re-illustrated: the capture stage, the two views, and what still waits on a decision |
 | [`app-layout.md`](../../ui/app-layout.md) | you need the target UI: the application window, the site's generated dashboard, and the seam between them |
-| [`design/temco-learn/`](../../../temco-learn/design/README.md) | you need the platform design itself: content model, registry, search, the offline CHM, editing, feedback, AI, governance |
+| [`design/t3000-help/`](../../../t3000-help/design/README.md) | you need the platform design itself: content model, registry, search, the offline CHM, editing, feedback, AI, governance |
 
 ## The three names, and why they are different
 
@@ -24,10 +24,10 @@ because that is where the content has to be.
 |---|---|
 | **T3000 Builder** | the application: the branded build of VS Code, with these modules built in |
 | **Temco Docs** | this module — the documentation features, in the application and in an ordinary VS Code window |
-| **Temco Learn** | the published site: the documentation people read |
+| **T3000 Help** | the published site: the documentation people read |
 
-One name for the tool, one for the module, one for the artifact. The module maintains content; Temco Learn
-displays it. Keeping them apart is what stops "put it in Temco Learn" from being ambiguous.
+One name for the tool, one for the module, one for the artifact. The module maintains content; T3000 Help
+displays it. Keeping them apart is what stops "put it in T3000 Help" from being ambiguous.
 
 ## The guide, and why a module has one
 
@@ -49,7 +49,7 @@ Every one of them is drawn with the shared page vocabulary from `temco-ui` (`pag
 
 ## Where the platform design lives
 
-[`temco-learn/design/`](../../../temco-learn/design/README.md) — 17 documents covering the content model, the
+[`t3000-help/design/`](../../../t3000-help/design/README.md) — 17 documents covering the content model, the
 registry, search, the offline CHM, the editing and git flow, feedback, the AI features, the implementation
 plan and the governance rules. `16-overview.md` is the one-page version.
 

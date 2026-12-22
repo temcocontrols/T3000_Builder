@@ -1,6 +1,6 @@
 // Where the site lives.
 //
-// The site is its own repository (`temcocontrols/temco-learn`): React, Fluent UI and Markdown, built by Vite, published
+// The site is its own repository (`temcocontrols/T3000_Help`): React, Fluent UI and Markdown, built by Vite, published
 // to GitHub Pages. This module is a client of it, not its owner — so everything here is a fact about that checkout: the
 // folder it sits in, whether the folder really is the site, and the one address it answers at when it runs.
 
@@ -23,7 +23,7 @@ export function siteRepo(): string {
 	if (typeof configured === 'string' && configured.trim().length > 0) {
 		return expandHome(configured.trim());
 	}
-	return path.join(os.homedir(), 'temco', 'temco-learn');
+	return path.join(os.homedir(), 'temco', 'T3000_Help');
 }
 
 /** Whether a folder is the site: its own manifest, and the content the catalog is built from. */

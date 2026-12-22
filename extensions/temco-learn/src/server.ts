@@ -55,7 +55,7 @@ export class Server implements vscode.Disposable {
 	constructor() {
 		this.status = vscode.window.createStatusBarItem(vscode.StatusBarAlignment.Right, 90);
 		this.status.command = 'temcoLearn.stopArtifact';
-		this.status.name = 'Temco Learn';
+		this.status.name = 'T3000 Help';
 	}
 
 	/** What is being served, when something is. */

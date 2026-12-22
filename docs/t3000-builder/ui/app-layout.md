@@ -60,7 +60,7 @@ editor (`vscode://file/…`), and this is where the page gets fixed:
 │  docs/help/registry.json  the structure     │    │   ┌──────────────────────────────────────────────────┐   │
 │  scripts/docs-*.mjs       the generators    │    │   │ CONTENT                                          │   │
 │                                            │    │   │  ▾ t3000                                         │   │
-│ ┌─ TEMCO LEARN — the site (ships) ───────┐ │    │   │    ▾ api-reference                               │   │
+│ ┌─ T3000 HELP — the site (ships) ────────┐ │    │   │    ▾ api-reference                               │   │
 │ │ /t3000/13.0/…   everything published   │ │    │   │      Data Points API   (wrong order)             │   │
 │ │ /feed/*.xml      changelog + releases  │ │    │   │        └ why: Order 20 already used              │   │
 │ │ downloads/      PDF · help file · zip  │ │    │   │    ▾ trends                                      │   │

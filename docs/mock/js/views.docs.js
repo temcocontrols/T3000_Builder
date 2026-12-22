@@ -91,7 +91,7 @@
 						'<div><div class="settings-strip__label">Version</div><div class="settings-strip__value cell-mono">13.0</div></div>' +
 						'<div><div class="settings-strip__label">Areas</div><div class="settings-strip__value">8</div></div>' +
 						'<div><div class="settings-strip__label">Build Targets</div><div class="settings-strip__value">Website · PDF · CHM · Search · AI index</div></div>' +
-						'<div><div class="settings-strip__label">Publishes To</div><div class="settings-strip__value">Temco Learn · /t3000/13.0/</div></div>' +
+						'<div><div class="settings-strip__label">Publishes To</div><div class="settings-strip__value">T3000 Help · /t3000/13.0/</div></div>' +
 						'</div>'
 				}) +
 				'</div>';
@@ -1064,7 +1064,7 @@
 					tone: 'warn',
 					eyebrow: 'Version ' + current.version,
 					title: '13.0 is not published yet',
-					desc: 'Two pages claim the same order and the offline help is at 612 of 1,254 topics. The site, the PDF and the search index are waiting in the build folder, one action from Temco Learn.',
+					desc: 'Two pages claim the same order and the offline help is at 612 of 1,254 topics. The site, the PDF and the search index are waiting in the build folder, one action from T3000 Help.',
 					actions:
 						ui.button('Open Review Center', { kind: 'primary', icon: 'check', open: 'docs/review' }) +
 						ui.button('See the Build', { icon: 'play', open: 'docs/builds' })
@@ -1191,7 +1191,7 @@
 					'<p>Every page carries an area, an order, an owner and the source it came from. Two pages cannot share an order inside one area — the build reports it as an error — and <strong>17</strong> pages are waiting for review right now.</p>',
 					'Documents', 'docs/knowledge') +
 				step(5, 'Build, then publish',
-					'A build turns approved pages into the artifacts readers get: the website, the PDF, the offline CHM, the search index and the AI index. Publishing points Temco Learn at one build.',
+					'A build turns approved pages into the artifacts readers get: the website, the PDF, the offline CHM, the search index and the AI index. Publishing points T3000 Help at one build.',
 					'<p>The AI index never blocks a build: a slow embedding pass delays answers, not readers. A published version is frozen, so a correction after release starts the next version rather than rewriting a link someone already sent.</p>',
 					'Build Center', 'docs/builds') +
 				'</div>' +
@@ -1199,7 +1199,7 @@
 				ui.rule({ label: 'Questions That Come Up', count: '5 answers' }) +
 				'<div class="howto__faq">' +
 				question('I edited a page — why has the site not changed?',
-					'Saving edits the page in the registry; the site reads a <em>build</em>. Run Build Center, then publish, and the page is on Temco Learn. Until then the edit is visible here and in review, and nowhere else.') +
+					'Saving edits the page in the registry; the site reads a <em>build</em>. Run Build Center, then publish, and the page is on T3000 Help. Until then the edit is visible here and in review, and nowhere else.') +
 				question('Do I lose a hand-written page when the source is read again?',
 					'No. A read only writes pages for files that changed, and leaves pages that were written in this window alone — <code>docs/scale-factor.md</code> is one of them.') +
 				question('Two pages have the same order. What now?',

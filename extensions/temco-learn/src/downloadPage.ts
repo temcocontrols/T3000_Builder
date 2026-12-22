@@ -190,7 +190,7 @@ export function html(state: DownloadFacts): string {
 
 	return [
 		hero({
-			eyebrow: 'Temco Learn',
+			eyebrow: 'T3000 Help',
 			mark: 'download',
 			title: 'Artifacts',
 			desc: `A build writes more than a website: ${plural(files, 'file')} across ${plural(shown.length, 'project')} are on this machine now. This page says what a build writes, where it lands, and which files are there — and the three steps a build takes to reach a reader: Temco Docs writes it, the panel adds it to the site, and the Publishing page publishes it.`,

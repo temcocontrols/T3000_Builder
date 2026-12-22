@@ -1,6 +1,6 @@
 # 16 — The platform in one document
 
-What Temco Learn produces, who does what, and what does not change.
+What T3000 Help produces, who does what, and what does not change.
 
 ---
 
@@ -43,7 +43,7 @@ The single source that feeds the site also produces the offline help file that s
                             └──────┬────────────────────┬──────┘
                                    │ published          │ wrapped
                     ┌──────────────▼──────┐   ┌─────────▼─────────┐
-                    │   TEMCO LEARN       │   │  the help file    │
+                    │   T3000 HELP        │   │  the help file    │
                     │   the site          │   │  offline, F1      │
                     │ every product and   │   └───────────────────┘
                     │ version, one search │

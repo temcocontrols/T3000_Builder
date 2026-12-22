@@ -140,7 +140,7 @@ Page ids stay the registry ids, so nothing in the registry has to change to sati
 
 ## Where it is published
 
-- **the package goes to the site**, at `temco-learn/content/<product>/<version>/`, committed by the publishing pipeline — the manifest exists so that moving the packages to object storage later is a change in `sync-content.mjs` alone;
+- **the package goes to the site**, at `T3000_Help/content/<product>/<version>/`, committed by the publishing pipeline — the manifest exists so that moving the packages to object storage later is a change in `sync-content.mjs` alone;
 - **the rendered copy becomes the version's download**, zipped with relative URLs as the offline copy, together with the PDF ([07](07-offline-pdf-chm.md));
 - **the help file ships beside the product executable** and is the F1 channel; it is not part of the package a reader browses;
 - **authoring preview: the engine's own server on :8080** (`npm run docs:serve`), never a published surface.

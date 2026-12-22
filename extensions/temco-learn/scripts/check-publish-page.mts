@@ -65,7 +65,7 @@ const publishing = createRequire(import.meta.url)(fileURLToPath(new URL('../out/
 const changes = Array.from({ length: 12 }, (_unused, index) => ({ code: 'A', path: `public/imported/t3000/13.0/page-${index}.html` }));
 
 const facts = (overrides: Record<string, unknown> = {}) => ({
-	where: 'temcocontrols/temco-learn',
+	where: 'temcocontrols/T3000_Help',
 	base: 'https://temcocontrols.github.io/docs/',
 	commit: '6f2c1ab',
 	at: new Date(Date.now() - 12 * 60e3).toISOString(),

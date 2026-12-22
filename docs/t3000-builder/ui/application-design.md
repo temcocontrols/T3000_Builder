@@ -120,15 +120,15 @@ create project ─▶ add source ─▶ registry ─▶ write ─▶ validate �
   rather than a dependency, because an export a colleague cannot open is not an export. `.docx` needs a writer package
   (`mammoth` is import-only) and is still owed.
 
-## Temco Learn
+## T3000 Help
 
-Temco Learn is its own module (`extensions/temco-learn`, the tenth), because a reader-facing website is not the same job as
-keeping a page in step with the code. **The website itself is a separate repository** — `temcocontrols/temco-learn`, Vite ·
+T3000 Help is its own module (`extensions/temco-learn`, the tenth), because a reader-facing website is not the same job as
+keeping a page in step with the code. **The website itself is a separate repository** — `temcocontrols/T3000_Help`, Vite ·
 React 19 · Fluent UI v9 · Markdown — and this module is a *client* of that checkout: it runs the site's own servers, builds it,
 shows it, writes new builds into it, and commits the result. Nothing about rendering the site lives here any more, so the site
 can be worked on, built and published by someone who never opens the editor.
 
-`temcoLearn.siteRepo` names the clone (empty means `~/Temco/temco-learn`). Everything below is a fact about that folder:
+`temcoLearn.siteRepo` names the clone (empty means `~/temco/T3000_Help`). Everything below is a fact about that folder:
 
 - `content/<project>/site.json` — the project's title, section and summary; `content/<project>/<version>/*.md` — the pages a
   person writes, with front matter for the title;
@@ -170,7 +170,7 @@ a row.
 
 | view | rows | the grey words |
 |---|---|---|
-| **Overview** | one row, `Temco Learn`, which opens the page | — |
+| **Overview** | one row, `T3000 Help`, which opens the page | — |
 | **Site** | **Preview the Site** (a state dot and one word; its heading opens the Site page; `Stop`/`Start`, `Open` and `Open in Browser :1025` under it), then **Library** (one row per project, at its newest version) | the state: `Running`, `Starting…`, `Stopped`, `Failed`, `Not set up`; projects served |
 | **Artifacts** | one row per project built on this machine, opening onto the files its build wrote; `Publish` closes the view (`initialSize: 4`) | **nothing** — the name only, and a hover carries the count and the paths; `Publish` puts its count at the row’s right end |
 
@@ -201,7 +201,7 @@ Browser`, which shows the port alone (`:1025`) — and both start the server fir
 difference a person feels, not for the API behind them: `Open` stays here, `Open in Browser` leaves for the browser they
 already have. Everything else a clone needs — clone, pull, install, build, change the folder or the port, the log — is the Site
 page's, because a second copy in the panel is how a panel and a page come to disagree about what is running. A clone that is
-not there swaps those rows for `Clone temco-learn…` and `Use an Existing Clone…`, and the heading says `Not set up` and
+not there swaps those rows for `Clone T3000 Help…` and `Use an Existing Clone…`, and the heading says `Not set up` and
 still opens the page that explains it.
 
 The heading's glyph is the **state**, not the site: a filled circle in `charts.green` while it serves, `sync~spin` while it
@@ -232,13 +232,13 @@ Artifacts page's business, not something to read here.
 **The Site page is where the clone is managed** (`src/sitePage.ts`, `temcoLearn.site.page`), and it is what `Preview the website`
 opens when there is no clone — a folder dialog was never an explanation. It reads the folder every time it is drawn
 (`src/siteFacts.ts`: branch, commit, ahead/behind, changed paths, `node_modules`, `dist`) and offers the act for each answer:
-clone into `~/temco/temco-learn`, use an existing clone, change the folder or the port, pull (`--ff-only`, never a merge),
+clone into `~/temco/T3000_Help`, use an existing clone, change the folder or the port, pull (`--ff-only`, never a merge),
 install, build, start, stop, open a terminal, and clear or open the log (`src/siteLog.ts`, the same bounded ring the publish
 page keeps). The runner grew the two git steps the page needs (`git`, `pull`, `clone`), so a clone and a pull print into the
 same log a build and a server do.
 
 The page is a control panel, not an article, and it names itself **`Documentation Site`** — `Site` said nothing the view
-title did not, and `Temco Learn` above it was a breadcrumb of one, which is a label pretending to be navigation. The title
+title did not, and `T3000 Help` above it was a breadcrumb of one, which is a label pretending to be navigation. The title
 block says **what the site is** (its own repository, the toolchain, one port) and the state (`Running · localhost:1025 ·
 built`, `Stopped`, `Failed`), then **one primary act chosen by that state** — `Clone` → `Install dependencies` → `Build the
 site` → `Start the site` → `Open`, with `Try again` when a start fails. `Open` goes to a tab in this window; the title
@@ -260,7 +260,7 @@ page, which is where those paths are listed. A clone with nothing changed links 
 end:
 
 ```
-temcocontrols/temco-learn · main · 577ca57 · committed 3 days ago
+temcocontrols/T3000_Help · main · 577ca57 · committed 3 days ago
 0 commits behind origin        5 paths changed
 ```
 
@@ -338,7 +338,7 @@ extension host: the tokens are Fluent's, the brand is Azure's blue, and every co
 in the house page language rather than a settings template — the brand wash with an eyebrow, a title and a note; one tinted
 callout; a section heading with the 2px Azure rule before it; an entry row per setting with its control at the right-hand
 end; a facts band; and links at the foot of the last block. `main.tsx` imports `temco-ui`'s `media/page.css`, so the wash, the
-rule, the row and the buttons are the same rules Temco Learn's Overview page is drawn by and the two pages cannot drift.
+rule, the row and the buttons are the same rules T3000 Help's Overview page is drawn by and the two pages cannot drift.
 
 The host's half is narrow: `src/settingsPages.ts` builds the bundle when a source tree has none (a compile wipes `out/`),
 hands the webview `settings.js` and `settings.css` under a content-security policy that allows nothing else, and answers three
@@ -403,7 +403,7 @@ document, so a write does not throw away the reader's scroll. `npm run build-web
    bar shows them instead, from a render that already had a reason to read the catalog.
 
 **Overview is an application page** (`src/overview.ts`, view type `temcoLearn.overview`), drawn with `temco-ui` the way every
-other page of ours is, and it is never published. It opens with the sentence that says what the module is for — *Temco Learn
+other page of ours is, and it is never published. It opens with the sentence that says what the module is for — *T3000 Help
 publishes the documentation website* — continued by the counts it reads from the snapshot (*3 projects are published today, 7
 versions and 42 pages between them*) so no project name is ever written into the prose. Then, in this order: one callout for what
 needs doing (or that nothing does, or that nothing has been built yet); **Publishing workflow**, four cards — *Build · Add ·

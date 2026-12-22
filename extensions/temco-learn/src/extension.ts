@@ -1,6 +1,6 @@
-// Temco Learn - the site, from the inside.
+// T3000 Help — the site, from the inside.
 //
-// The site is its own repository (`temcocontrols/temco-learn`): React, Fluent UI, Markdown, built by Vite, published to
+// The site is its own repository (`temcocontrols/T3000_Help`): React, Fluent UI, Markdown, built by Vite, published to
 // GitHub Pages. This module is a client of that checkout and owns none of it - it runs the site's servers, builds it,
 // shows it in the editor, writes new builds into it, and commits the result. Authoring stays in `temco-docs`, which owns
 // the registry, the editor and the build: one direction only, this module calls `temcoDocs.buildSite` when it needs a
@@ -59,7 +59,7 @@ function whyWaiting(id: string, site: Site): string {
 }
 
 export function activate(context: vscode.ExtensionContext): void {
-	const output = vscode.window.createOutputChannel('Temco Learn');
+	const output = vscode.window.createOutputChannel('T3000 Help');
 	// The clone's own commands — clone, pull, install, build, serve — write to one bounded log the Site page reads, and to
 	// the output channel for anyone who wants the whole thing.
 	const siteLog = new SiteLog();
@@ -210,7 +210,7 @@ export function activate(context: vscode.ExtensionContext): void {
 			complain(started.reason ?? 'The site is not running.');
 			return;
 		}
-		preview.show(pageUrl(started.url, target?.project, target?.version, target?.href), 'Temco Learn');
+		preview.show(pageUrl(started.url, target?.project, target?.version, target?.href), 'T3000 Help');
 		refresh();
 	};
 
@@ -221,7 +221,7 @@ export function activate(context: vscode.ExtensionContext): void {
 			canSelectFolders: true,
 			canSelectMany: false,
 			openLabel: 'Use This Folder',
-			title: 'Choose the Clone of temcocontrols/temco-learn'
+			title: 'Choose the T3000 Help Clone'
 		});
 		const folder = chosen?.[0]?.fsPath;
 		if (folder === undefined) {
@@ -335,7 +335,7 @@ export function activate(context: vscode.ExtensionContext): void {
 			if (stats.isDirectory()) {
 				const base = await server.serve(file);
 				preview.setStatus({ tone: 'running', text: 'build output' });
-				preview.show(base + 'index.html', 'Temco Learn - ' + path.basename(file), { onClose: () => server.stop() });
+				preview.show(base + 'index.html', 'T3000 Help - ' + path.basename(file), { onClose: () => server.stop() });
 				return;
 			}
 			await vscode.env.openExternal(vscode.Uri.file(file));
@@ -468,7 +468,7 @@ export function activate(context: vscode.ExtensionContext): void {
 			const theirs = editsOf(facts.changes);
 			if (facts.changes.length > MANY_PATHS) {
 				const answer = await vscode.window.showInformationMessage(
-					plural(facts.changes.length, 'path') + ' will be committed from temco-learn',
+					plural(facts.changes.length, 'path') + ' will be committed from T3000 Help',
 					{
 						detail:
 							facts.changes
@@ -488,7 +488,7 @@ export function activate(context: vscode.ExtensionContext): void {
 				}
 			}
 			const message = await vscode.window.showInputBox({
-				title: 'Publish temco-learn',
+				title: 'Publish T3000 Help',
 				prompt:
 					theirs.length === 0
 						? `${plural(facts.changes.length, 'path')} to commit — the message git will carry`
@@ -708,7 +708,7 @@ export function activate(context: vscode.ExtensionContext): void {
 	/** Clone the site into the folder the module is pointed at, then stop: install and build are their own presses. */
 	const clone = async (): Promise<void> => {
 		const folder = repo();
-		const url = 'https://github.com/temcocontrols/temco-learn.git';
+		const url = 'https://github.com/temcocontrols/T3000_Help.git';
 		if (fs.existsSync(folder) && (await fs.promises.readdir(folder).catch(() => [])).length > 0) {
 			publishSink.appendLine('[clone] ' + folder + ' already has something in it; nothing was cloned');
 			sitePage.open();
@@ -800,7 +800,7 @@ export function activate(context: vscode.ExtensionContext): void {
 			return;
 		}
 		if (facts.behind === 0) {
-			say('temco-learn is already up to date' + (facts.ahead > 0 ? ' — ' + plural(facts.ahead, 'commit') + ' here are not pushed' : '') + '.');
+			say('T3000 Help is already up to date' + (facts.ahead > 0 ? ' — ' + plural(facts.ahead, 'commit') + ' here are not pushed' : '') + '.');
 			sitePage.report({ title: 'Already up to date' });
 			return;
 		}
@@ -813,7 +813,7 @@ export function activate(context: vscode.ExtensionContext): void {
 		const pulled = await vscode.window.withProgress(
 			{
 				location: vscode.ProgressLocation.Notification,
-				title: 'Pulling ' + plural(facts.behind, 'commit') + ' into temco-learn',
+				title: 'Pulling ' + plural(facts.behind, 'commit') + ' into T3000 Help',
 				cancellable: false
 			},
 			() => runner.pull(log)
@@ -833,7 +833,7 @@ export function activate(context: vscode.ExtensionContext): void {
 			.some((line) => /(^|\/)(package\.json|package-lock\.json)$/u.test(line.trim()));
 
 		const answer = await vscode.window.showInformationMessage(
-			'Pulled ' + plural(facts.behind, 'commit') + ' into temco-learn. The preview still serves the build made before them.',
+			'Pulled ' + plural(facts.behind, 'commit') + ' into T3000 Help. The preview still serves the build made before them.',
 			'Build now',
 			'Later'
 		);
@@ -862,7 +862,7 @@ export function activate(context: vscode.ExtensionContext): void {
 			await runner.stop();
 			await runner.start(log);
 		}
-		say('temco-learn is on the new code and the site is built from it.');
+		say('T3000 Help is on the new code and the site is built from it.');
 		refresh();
 		sitePage.report({ title: 'Pulled ' + plural(facts.behind, 'commit') + ' and built the site' });
 	};
@@ -874,7 +874,7 @@ export function activate(context: vscode.ExtensionContext): void {
 			canSelectFolders: true,
 			canSelectMany: false,
 			openLabel: 'Use This Clone',
-			title: 'Choose the temco-learn clone'
+			title: 'Choose the T3000 Help clone'
 		});
 		const folder = chosen?.[0]?.fsPath;
 		if (folder === undefined) {
@@ -1041,12 +1041,12 @@ export function activate(context: vscode.ExtensionContext): void {
 				sitePage.open();
 				return;
 			}
-			const terminal = vscode.window.createTerminal({ name: 'Temco Learn', cwd: repo() });
+			const terminal = vscode.window.createTerminal({ name: 'T3000 Help', cwd: repo() });
 			terminal.show();
 		}),
 		vscode.commands.registerCommand('temcoLearn.site.remote', async (target?: { path?: string }) => {
 			const facts = await readRepoFacts(repo());
-			const where = facts.where ?? 'temcocontrols/temco-learn';
+			const where = facts.where ?? 'temcocontrols/T3000_Help';
 			const path = typeof target?.path === 'string' && target.path !== '' ? '/' + target.path : '';
 			await vscode.env.openExternal(vscode.Uri.parse('https://github.com/' + where + path));
 		}),

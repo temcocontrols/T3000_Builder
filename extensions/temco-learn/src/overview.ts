@@ -33,7 +33,7 @@ export class OverviewPage implements vscode.Disposable {
 		}
 		// A restored tab is drawn into rather than replaced: it keeps its place in the strip, and closing it as well
 		// as working on it would leave an empty tab of the same name behind.
-		this.opened = restored ?? vscode.window.createWebviewPanel(OVERVIEW_VIEW_TYPE, 'Temco Learn', pageColumn(), {
+		this.opened = restored ?? vscode.window.createWebviewPanel(OVERVIEW_VIEW_TYPE, 'T3000 Help', pageColumn(), {
 			enableScripts: true,
 			localResourceRoots: []
 		});
@@ -61,7 +61,7 @@ export class OverviewPage implements vscode.Disposable {
 			return;
 		}
 		const state = await this.read();
-		opened.webview.html = page(html(state), { title: 'Temco Learn', script: commandScript, extraCss: PAGE_STYLE });
+		opened.webview.html = page(html(state), { title: 'T3000 Help', script: commandScript, extraCss: PAGE_STYLE });
 	}
 }
 
@@ -122,14 +122,14 @@ function head(state: Snapshot): string {
 	const published = state.published;
 	const desc =
 		projects === 0
-			? "Temco Learn is the documentation website. It is built from its own repository — Markdown pages under six sections, one folder per project and version — and this module runs, builds, previews and publishes that repository. Nothing is on the site yet: add a build, or write a page in it."
-			: `Temco Learn is the documentation website. It is built from its own repository — Markdown pages under six sections, one folder per project and version — and this module runs, builds, previews and publishes that repository. It holds ${plural(projects, 'project')}, ${plural(versions, 'version')} and ${plural(pages, 'page')} today; this page says what needs doing, and the four steps that get a page to a reader.`;
+			? "T3000 Help is the documentation website. It is built from its own repository — Markdown pages under six sections, one folder per project and version — and this module runs, builds, previews and publishes that repository. Nothing is on the site yet: add a build, or write a page in it."
+			: `T3000 Help is the documentation website. It is built from its own repository — Markdown pages under six sections, one folder per project and version — and this module runs, builds, previews and publishes that repository. It holds ${plural(projects, 'project')}, ${plural(versions, 'version')} and ${plural(pages, 'page')} today; this page says what needs doing, and the four steps that get a page to a reader.`;
 	const note =
 		published.commit === undefined
 			? { text: 'Never published — the website is not on the internet yet', mark: 'clock' }
 			: { text: `Last publish ${published.commit} · ${ago(published.at)}`, mark: 'clock', link: { command: 'temcoLearn.openPublished' } };
 	return hero({
-		eyebrow: 'Temco Learn',
+		eyebrow: 'T3000 Help',
 		mark: 'book',
 		title: 'Overview',
 		desc,
@@ -161,7 +161,7 @@ function update(state: Snapshot): string {
 			? ''
 			: ` ${plural(repo.changes.length, 'path')} changed in the clone, so pull from the Site page once those are committed or discarded.`;
 	return callout({
-		title: `temco-learn has ${commits} you do not have`,
+		title: `T3000 Help has ${commits} you do not have`,
 		desc: `The site repository moved on: ${where}.${changes} Pulling brings the source, then the site is rebuilt from it.`,
 		mark: 'sync',
 		actions:

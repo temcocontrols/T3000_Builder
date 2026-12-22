@@ -1,6 +1,6 @@
 # T3000 Builder — architecture
 
-T3000 Builder is the **authoring** application: a desktop app built on a VS Code fork where documentation is written, organised into projects, built into a website — plus a whole-guide PDF and a Windows help file — and published to [Temco Learn](../temco-learn/README.md), the site readers open.
+T3000 Builder is the **authoring** application: a desktop app built on a VS Code fork where documentation is written, organised into projects, built into a website — plus a whole-guide PDF and a Windows help file — and published to [T3000 Help](../t3000-help/README.md), the site readers open.
 
 Everything Temco builds is either **the shell** (application behaviour) or **a module** (a feature).
 
@@ -26,9 +26,9 @@ write  →  build  →  add  →  make the downloads  →  publish  →  GitHub 
 | Repository | Is |
 |---|---|
 | `T3000_Builder` | the application: the shell and every module |
-| `temco-learn` | the published documentation site ([Temco Learn](../temco-learn/README.md)) |
+| `temco-learn` | the published documentation site ([T3000 Help](../t3000-help/README.md)) |
 
-The application and all its modules live in one repository. `temco-learn` is separate because it is a published artifact, not a module.
+The application and all its modules live in one repository. `T3000_Help` is separate because it is a published artifact, not a module.
 
 ## Layout
 
@@ -111,7 +111,7 @@ Nothing needs registering for a module to build or ship: the build picks up ever
 
 ## Publishing your documentation
 
-New to the platform? Start here: from an empty folder to a page on Temco Learn, in nine steps, each with a file to look at before you go on — [introduction.md](./introduction.md). The same document carries the rest of what a project can do — sources, the editor, validate, release, export, translate — in *Beyond the flow*.
+New to the platform? Start here: from an empty folder to a page on T3000 Help, in nine steps, each with a file to look at before you go on — [introduction.md](./introduction.md). The same document carries the rest of what a project can do — sources, the editor, validate, release, export, translate — in *Beyond the flow*.
 
 ## Naming
 
@@ -165,8 +165,8 @@ A container with no views is not shown, so a container may be declared before it
 5. `temco-docs` owns the catalog and every page write.
 6. Read-only by default. The application writes only in the five documented cases, each behind its own command and a confirmation naming the path or the value.
 7. Nothing is ever written to a source repository.
-8. The only thing the application pushes is the site: a publish commits `temco-learn` and pushes `main`, and its CI deploys to Pages ([introduction.md](./introduction.md)). A project's own build is never deployed from here.
-9. A build engine sits behind the content-package contract ([content-package.md](../temco-learn/content-package.md)); nothing outside the engine's own folder names it.
+8. The only thing the application pushes is the site: a publish commits `T3000_Help` and pushes `main`, and its CI deploys to Pages ([introduction.md](./introduction.md)). A project's own build is never deployed from here.
+9. A build engine sits behind the content-package contract ([content-package.md](../t3000-help/content-package.md)); nothing outside the engine's own folder names it.
 10. Runtimes and models are downloaded on request into the user's own folder; the engine runs on loopback only.
 11. A guide is a promise, so the docs are checked against the manifests: every `temco*.*` id in backticks must be a declared command, a registered command or a setting, every relative link and `#anchor` must land, `json` examples must parse, screenshot slots must be numbered `00, 01, 02 …`, and `## Step N` must not skip. Rename a command and the guide fails ([introduction.md](./introduction.md) is the guide; `npm run check-temco-docs` is the check).
 

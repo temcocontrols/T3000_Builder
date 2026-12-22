@@ -244,7 +244,7 @@ function meta(repo: RepoFacts): string {
 	if (!repo.ready) {
 		return `<div class="site-meta"><span class="site-meta__repo">${escapeHtml(whereLine(repo))}</span></div>`;
 	}
-	const where = repo.where ?? 'temcocontrols/temco-learn';
+	const where = repo.where ?? 'temcocontrols/T3000_Help';
 	const facts = [
 		metaLink(where, 'temcoLearn.site.remote', undefined, true),
 		escapeHtml(repo.branch ?? 'no branch')
@@ -414,7 +414,7 @@ export function html(state: SitePageFacts): string {
 
 	const actions: { label: string; command: string; args?: unknown; mark?: string; kind?: 'primary' | 'link' }[] = [];
 	if (!repo.ready) {
-		actions.push({ label: 'Clone temco-learn', command: 'temcoLearn.site.clone', mark: 'download', kind: 'primary' });
+		actions.push({ label: 'Clone T3000 Help', command: 'temcoLearn.site.clone', mark: 'download', kind: 'primary' });
 		actions.push({ label: 'Use an existing clone…', command: 'temcoLearn.site.useExisting', mark: 'folder' });
 	} else if (running) {
 		actions.push({ label: 'Open', command: 'temcoLearn.site.preview', mark: 'globe', kind: 'primary' });
@@ -577,7 +577,7 @@ function report(held: Report): string {
 /** Where the clone is and what it last did: the facts the title block carries instead of a sentence. */
 function whereLine(repo: RepoFacts): string {
 	if (!repo.ready) {
-		return `${repo.where ?? 'temcocontrols/temco-learn'} · not on this machine yet`;
+		return `${repo.where ?? 'temcocontrols/T3000_Help'} · not on this machine yet`;
 	}
 	const parts = [repo.where ?? 'no origin', repo.branch ?? 'no branch'];
 	if (repo.commit !== undefined) {

@@ -1,4 +1,4 @@
-// Temco Learn — the published site, as a reader sees it.
+// T3000 Help — the published site, as a reader sees it.
 //
 // Rebuilt from the mock (`docs/mock/js/views.platform.js`: `learn/home`, `learn/t3000`, `learn/article`,
 // `learn/downloads`, `learn/paths`). The markup and the wording are the mock's; the rows are now the platform's
@@ -99,7 +99,7 @@ export class LearnPages {
 	constructor(private readonly context: vscode.ExtensionContext) { }
 
 	async home(restored?: vscode.WebviewPanel): Promise<void> {
-		this.open('home', LEARN_HOME_VIEW_TYPE, 'Temco Learn', homeBody(await readLearnFacts(this.context)), restored);
+		this.open('home', LEARN_HOME_VIEW_TYPE, 'T3000 Help', homeBody(await readLearnFacts(this.context)), restored);
 	}
 
 	/**
@@ -113,7 +113,7 @@ export class LearnPages {
 		const newest = facts.releases[0];
 		if (newest === undefined) {
 			this.open('article', LEARN_ARTICLE_VIEW_TYPE, 'Article', `${head({
-				studio: 'Temco Learn',
+				studio: 'T3000 Help',
 				title: 'Nothing is published yet',
 				mark: 'document',
 				desc: 'A reader\u2019s page is a file a release put on disk. Build the site and publish it, and this opens the site itself.',
@@ -234,7 +234,7 @@ function homeBody(facts: LearnFacts): string {
 	].filter((part) => part !== '').join(' · ');
 
 	return `${hero({
-		eyebrow: 'Temco Learn',
+		eyebrow: 'T3000 Help',
 		title: facts.project === undefined ? 'Documentation for Temco Controls products' : facts.project,
 		desc: 'This window reads one documentation set: the pages in the project it has open, the files its builds wrote, and the versions it published. Everything below is measured from those, never typed in.',
 		descWide: true,
@@ -287,7 +287,7 @@ function nextStep(
 		return {
 			mark: 'info',
 			title: 'Nothing is being read yet',
-			desc: 'Temco Learn reads the documentation registry of the project this window has open. Pick a project, and its areas, pages and their state appear here.',
+			desc: 'T3000 Help reads the documentation registry of the project this window has open. Pick a project, and its areas, pages and their state appear here.',
 			actions: button('Open the registry', 'temcoDocs.openRegistry', { kind: 'primary' })
 		};
 	}
@@ -351,7 +351,7 @@ function downloadsBody(facts: LearnFacts): string {
 	}).join('');
 
 	return `${head({
-		studio: 'Temco Learn',
+		studio: 'T3000 Help',
 		title: 'Downloads',
 		mark: 'download',
 		desc: 'The offline files the builds left. A version stays openable after a newer one ships — and which versions were published is on Releases, so the list here is files only.',

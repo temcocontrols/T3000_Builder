@@ -66,7 +66,7 @@ export function activate(context: vscode.ExtensionContext): void {
 	// is linked from the Overview rather than drawn twice from the same registry.
 	const dashboard = new DashboardPages(context);
 	context.subscriptions.push(dashboard);
-	// Temco Learn: the published site as a reader sees it — Home, T3000, an article, Downloads, Learning Paths.
+	// T3000 Help: the published site as a reader sees it — Home, T3000, an article, Downloads, Learning Paths.
 	const learn = new LearnPages(context);
 	context.subscriptions.push(
 		help,

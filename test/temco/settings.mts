@@ -143,7 +143,7 @@ test('the Startup view offers the activity bar\'s own panels, in the manifests\'
 			...platform(
 				{ extension: 'temcocontrols.temco-workbench', panels: [panel('temcoDashboard', 'Home')] },
 				{ extension: 'temcocontrols.temco-docs', panels: [panel('temco', 'Documentation'), panel('temcoForum', 'Forum')] },
-				{ extension: 'temcocontrols.temco-learn', panels: [panel('temcoLearn', 'Temco Learn')] }
+				{ extension: 'temcocontrols.temco-learn', panels: [panel('temcoLearn', 'T3000 Help')] }
 			),
 			// Not ours: another vendor's panel is not a place this platform can start in.
 			{ id: 'someone.else', packageJSON: { publisher: 'someone', contributes: { viewsContainers: { activitybar: [panel('theirPanel', 'Theirs')] } } } }

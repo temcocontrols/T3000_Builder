@@ -413,7 +413,7 @@ function homeBody(): string {
 		go: t('Search')
 	})}</div>
 <div class="mt-24">
-	${part({ title: t('Start Here'), count: t('4 pages'), note: t('The documentation is a project like any other: its pages are in the Documents tree, and the site they build is Temco Learn.') })}
+	${part({ title: t('Start Here'), count: t('4 pages'), note: t('The documentation is a project like any other: its pages are in the Documents tree, and the site they build is T3000 Help.') })}
 	${entries([
 		entryRow({ mark: 'graduation', title: t('Getting started with T3000'), meta: t('install, connect, and a first point that answers'), command: 'temcoDocs.documents', go: t('Open') }),
 		entryRow({ mark: 'key', title: t('Keyboard shortcuts'), meta: t('the keys this window binds, by group'), command: 'temcoWorkbench.help.keys', go: t('Open') }),

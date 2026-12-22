@@ -3,7 +3,7 @@
  *  Licensed under the MIT License. See License.txt in the project root for license information.
  *--------------------------------------------------------------------------------------------*/
 
-// *Temco Learn* — the readings its surfaces share.
+// *T3000 Help* — the readings its surfaces share.
 //
 // There used to be a webview panel here drawing a second Learn home page. The panel is a native tree now
 // (`learnTree.ts`), and its front door is the Learn page (`learnPages.ts`), so what is left here is the handful of

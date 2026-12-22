@@ -68,10 +68,10 @@ Module._load = function (request: string, parent: unknown, isMain: boolean) {
 const site = createRequire(import.meta.url)(fileURLToPath(new URL('../out/sitePage.js', import.meta.url))) as PageModule;
 
 const repo = {
-	folder: 'C:/Users/Double/temco/temco-learn',
+	folder: 'C:/Users/Double/temco/T3000_Help',
 	ready: true,
 	cloned: true,
-	where: 'temcocontrols/temco-learn',
+	where: 'temcocontrols/T3000_Help',
 	base: 'https://temcocontrols.github.io/docs/',
 	branch: 'main',
 	commit: '577ca57',

@@ -2,7 +2,7 @@
 //
 // The vocabulary is the kit's, rule for rule — the brand wash with a title and a note, one tinted callout, a section heading
 // with the brand rule before it, an entry row per fact, a facts band, and links at the foot of a block — so a settings page
-// and Temco Learn's Overview page are drawn by the same rules. What is here is that vocabulary as components, so five pages
+// and T3000 Help's Overview page are drawn by the same rules. What is here is that vocabulary as components, so five pages
 // cannot drift from each other either.
 
 import { ReactNode } from 'react';
@@ -143,7 +143,7 @@ export function Cards(props: { children: ReactNode }): React.ReactElement {
 /**
  * One card: the mark and the name on its first line, the sentence under them, the facts at its foot.
  *
- * It is the kit's `.az-card` — the shape Temco Learn's Overview page uses for a reading — rather than a second kind of
+ * It is the kit's `.az-card` — the shape T3000 Help's Overview page uses for a reading — rather than a second kind of
  * box. `idle` is for a thing this window knows about but has not loaded: the card keeps its place and loses its weight,
  * so "not here yet" reads without a second colour.
  */

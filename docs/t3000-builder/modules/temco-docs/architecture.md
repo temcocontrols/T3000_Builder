@@ -22,7 +22,7 @@ C:\QN\temcocontrols\
 │   │   ├─ src/extension.ts       view, status bar, commands, file watcher
 │   │   └─ src/…                  builds, report, scaffold, feedback, ai/ — the module table is in extension-design.md
 │   │   └─ media/docs.svg         the view icon
-│   ├─ docs/temco-learn/design/ the platform design (17 documents)
+│   ├─ docs/t3000-help/design/  the platform design (17 documents)
 │   └─ product.json               branding of the application: name, icon, protocol, gallery
 │
 └─ docfx                          the publishing engine — upstream, pinned
@@ -98,7 +98,7 @@ C:\QN\temcocontrols\
    applied, or an empty registry where a folder they have open has none. Nothing under `_admin/` or `_edit/` is
    ever written — those are generated pages — and nothing else in the folder is touched. Nothing is ever
    committed. One deliberate
-   exception: the platform **design** lives at `docs/temco-learn/design/`, because the design of a thing belongs
+   exception: the platform **design** lives at `docs/t3000-help/design/`, because the design of a thing belongs
    with the thing. The product repo keeps the content and the pipeline; it does not register or publish the design
    pages.
 2. **The application is packaging, not features.** The shell holds the branding, the default layout and the build.

@@ -7,8 +7,8 @@ The application's own surfaces — and the only module that is not a domain.
 | Extension id | `temcocontrols.temco-workbench` |
 | Namespace | `temcoWorkbench` |
 | State | active |
-| Views | **Dashboard** (Overview, Projects, What needs doing), **Workspaces**, **Temco Learn** (Site, Delivery), **Settings** (one group of six rows, ordered from the window outward), **Help** (Learn, Support) |
-| Pages | the **dashboard** (`temcoWorkbench.overview`, `.activity`, `.health`), the **needs page** (`temcoWorkbench.openNeeds`), **Workspaces** (five), **Temco Learn** (five), **Settings** (five), **Help** (six) |
+| Views | **Dashboard** (Overview, Projects, What needs doing), **Workspaces**, **T3000 Help** (Site, Delivery), **Settings** (one group of six rows, ordered from the window outward), **Help** (Learn, Support) |
+| Pages | the **dashboard** (`temcoWorkbench.overview`, `.activity`, `.health`), the **needs page** (`temcoWorkbench.openNeeds`), **Workspaces** (five), **T3000 Help** (five), **Settings** (five), **Help** (six) |
 | Requires | `temcocontrols.temco-store`, `temcocontrols.temco-ui`, `temcocontrols.temco-repositories`, `temcocontrols.temco-docs` |
 | Settings | `temcoWorkbench.start.open` |
 | Builds | `npm run build-webview` writes `out/webview/settings/` — also run by `build-webviews` and `vscode:prepublish` |
@@ -22,7 +22,7 @@ src/dashboard.ts      Overview, Recent Activity, Coverage & Health
 src/home.ts           the dashboard summary the startup falls back to
 src/needsPage.ts      what wants a person, said in full
 src/workspaces.ts     All Workspaces, one workspace, New Workspace, Templates
-src/learnPages.ts     Temco Learn: Home, T3000, an article, Downloads, Learning Paths
+src/learnPages.ts     T3000 Help: Home, T3000, an article, Downloads, Learning Paths
 src/settingsPages.ts  General (a Fluent bundle), Modules, Branding, AI Runtime, Publishing
 webview/settings/     the General page: React, Fluent UI seeded with Azure, the kit's page language
 scripts/build-webview.mts  builds it into out/webview/settings/

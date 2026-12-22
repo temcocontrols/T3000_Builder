@@ -1,19 +1,19 @@
 # 01 — The platform
 
-What Temco Learn publishes, the model it follows, and which document carries each part of the design.
+What T3000 Help publishes, the model it follows, and which document carries each part of the design.
 
 ---
 
 ## What it publishes
 
-Temco Learn carries the documentation of the products: controllers, protocols, APIs, SDKs, architecture notes, troubleshooting, release notes and manuals. One corpus serves two readers — a person browsing the site, and a person reading F1 help inside the product with no network.
+T3000 Help carries the documentation of the products: controllers, protocols, APIs, SDKs, architecture notes, troubleshooting, release notes and manuals. One corpus serves two readers — a person browsing the site, and a person reading F1 help inside the product with no network.
 
 The corpus is Markdown in Git, in the product repository, in the folders it already occupies. Everything else — the content package, the site, the offline copy, the PDF, the help file and the index the AI reads — is generated from it.
 
 | Output | Produced by | Detailed in |
 |---|---|---|
 | the content package | the engine, one per product and version | [03](03-site-project.md) |
-| the site | Temco Learn, over the published packages | [`../README.md`](../README.md) |
+| the site | T3000 Help, over the published packages | [`../README.md`](../README.md) |
 | the search index | built per package, queried through the site | [06](06-search.md) |
 | the offline copy | a zip of the rendered output, with relative URLs | [07](07-offline-pdf-chm.md) |
 | the PDF manual | `docfx pdf` → `T3000-Learn.pdf` | [07](07-offline-pdf-chm.md) |
@@ -55,7 +55,7 @@ A prose change is always a diff a person accepts; a mechanical edit may be appli
 |---|---|---|
 | 1 — content | the Markdown, the images, and the registry that describes them | [05](05-content-and-registry.md) |
 | 2 — engine | the build: the content package, the rendered copies, the PDF, the search data and the help file | [02](02-docfx-engine.md), [03](03-site-project.md), [04](04-template.md), [07](07-offline-pdf-chm.md) |
-| 3 — the site | Temco Learn: the pages people read, search, downloads and the assistant | [`../README.md`](../README.md), [06](06-search.md), [09](09-feedback-subscriptions-notifications.md) |
+| 3 — the site | T3000 Help: the pages people read, search, downloads and the assistant | [`../README.md`](../README.md), [06](06-search.md), [09](09-feedback-subscriptions-notifications.md) |
 | 4 — search | the index, the facets, and the signals that feed the review queue | [06](06-search.md) |
 | 5 — collaboration | pull requests, review, the gates, and the docs-owed check | [08](08-editing-and-git.md), [11](11-review-and-cicd.md) |
 | 6 — AI | commit analysis, impact analysis, drafting and assistance | [12](12-ai-features.md) |
@@ -186,7 +186,7 @@ The dashboard shows the current health; the weekly report carries the trend.
 | one Markdown source in git | yes | the structure declared in one place |
 | help file with F1 | yes | the F1 id map completed |
 | full-text search | inside the help file | one index for the site and the app |
-| documentation site | no | Temco Learn, at `/{product}/{version}/{page}` |
+| documentation site | no | T3000 Help, at `/{product}/{version}/{page}` |
 | offline reading | the help file | an offline site package and a PDF |
 | the product's own help | yes, through F1 | the same pages, generated from the registry |
 | provenance per page | git history | author, version and review state shown on the page |

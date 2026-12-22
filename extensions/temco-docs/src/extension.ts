@@ -1113,7 +1113,7 @@ export function activate(context: vscode.ExtensionContext): TemcoDocsApi {
       await vscode.commands.executeCommand('temcoLearn.site.preview');
     }),
     vscode.commands.registerCommand('temcoDocs.stopServing', () => vscode.commands.executeCommand('temcoLearn.site.stop')),
-    // The Temco Learn site: every product on it, as a reader sees it.
+    // The T3000 Help site: every product on it, as a reader sees it.
     vscode.commands.registerCommand('temcoDocs.openLearn', () => vscode.commands.executeCommand('temcoLearn.site.preview')),
     // An artifact is a file the build wrote, so opening one is opening a file — not a copy the platform keeps.
     vscode.commands.registerCommand('temcoDocs.openArtifact', async (file?: unknown) => {

@@ -6,7 +6,7 @@ Screenshots, self-check and issue reporting from inside T3000. The page is React
 
 | # | Part | Origin | Runs | Who |
 |---|---|---|---|---|
-| 1 | Documentation | temco-learn | published site, `Help ▸ Documentation (F1)` | clients |
+| 1 | Documentation | T3000_Help | published site, `Help ▸ Documentation (F1)` | clients |
 | 2 | Report an Issue | new | React page `/#/report` on `:9103` | clients |
 | 3 | Triage | t3000-builder | GitHub Actions + the issue | us |
 
@@ -28,7 +28,7 @@ Screenshots, self-check and issue reporting from inside T3000. The page is React
 │   docs.search · docs.page · diag.device · diag.ports · diag.fdd             │
 │   diag.log_tail · diag.build · report.suggest                               │
 │                                                                             │
-│ data: docs index (built from temco-learn) · fdd rules · log files            │
+│ data: docs index (built from T3000 Help) · fdd rules · log files             │
 │ AI chat (/api/ai/chat) uses the same tool registry                           │
 └──────────┬──────────────────────────────────────────────────────────────────┘
            │ HTTPS, only when the user picks GitHub

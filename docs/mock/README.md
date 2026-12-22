@@ -79,7 +79,7 @@ The tinted panel (`.hero-panel`, built by `M.ui.hero`) appears **once** on a sur
 | Review Center | two errors keep 13.0 from publishing |
 | Build Center | the offline help is still compiling |
 | Devices | one controller has not answered for two hours |
-| Temco Learn › T3000 | 13.0 is building; readers still get 12.9 |
+| T3000 Help › T3000 | 13.0 is building; readers still get 12.9 |
 | Workspaces › T3000 | everything in this window is this workspace |
 
 Three tones: `accent` for something in motion, `warn` for something blocking, `ok` for something finished. Everything else — a note about how reading a source works, a preference, a definition — is a callout or a card. A second tinted panel on the same surface turns the signal into decoration.
@@ -170,9 +170,9 @@ Chat, Actions, Citations, Local Models and Knowledge Base describe one thing fro
 
 One layout rule came out of these pages and applies everywhere: `.page-head__main` is `flex: 1 1 auto` and `.page-head__actions` is `flex: 0 0 auto`, so the description wraps before a pair of buttons is stacked into a column.
 
-## The Temco Learn pages
+## The T3000 Help pages
 
-Temco Learn is the published site shown as a reader sees it, so it keeps its own look — a hero with a search box, product cards, a three-part article — but it takes its facts from the same registers as everything else.
+T3000 Help is the published site shown as a reader sees it, so it keeps its own look — a hero with a search box, product cards, a three-part article — but it takes its facts from the same registers as everything else.
 
 - **Home** — the hero, then `Products` as a group head whose note is derived from the releases (`12.9 is live, 13.0 is still building`), then a row of four product cards whose page counts come from `data.knowledge`, and a pair of plain sections: `Learning Paths` and `Downloads`, each four rows deep at most and each with a `All …` action in its head.
 - **Product page** (T3000) — the same group-head-and-note shape over the eight areas, one card each, using the area's own sentence and the count and stale number the registry holds. The panel above says what state the version is in, so no card has to.
@@ -224,7 +224,7 @@ The Query Editor opens with *Stale pages by area*, and its result is computed fr
 | **Workspaces** | All Workspaces · T3000 · Templates |
 | **Documentation** | Projects · Repositories · Sources · Knowledge · Review Center · Build Center · Releases · How To Use |
 | **AI Hub** | Chat · Actions · Citations · Local Models · Knowledge Base |
-| **Temco Learn** | Home · T3000 · Article Preview · Downloads · Learning Paths |
+| **T3000 Help** | Home · T3000 · Article Preview · Downloads · Learning Paths |
 | **Devices** | Devices · Firmware · Health & Alarms · Schedules · Trend Logs · Backups |
 | **I/O Studio** | Point Browser · Mapping · Logic · Live Values · Trends |
 | **BACnet Studio** | Discovery · Object Browser · Alarms · Trend Logs · Schedules |

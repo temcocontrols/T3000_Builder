@@ -157,7 +157,7 @@ const newReads = (state: unknown) => new views.Reads(async () => state);
 test('the Overview view is one row, and it opens the page', async () => {
 	const provider = new views.OverviewTree();
 	const [root] = await provider.getChildren();
-	assert.equal(root.label, 'Temco Learn');
+	assert.equal(root.label, 'T3000 Help');
 	assert.equal(root.command?.command, 'temcoLearn.overview');
 	assert.deepEqual(await provider.getChildren(root), [], 'the Overview view still lists facts');
 });

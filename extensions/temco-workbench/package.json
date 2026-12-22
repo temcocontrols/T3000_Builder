@@ -81,7 +81,7 @@
     "commands": [
       {
         "command": "temcoWorkbench.learn.home",
-        "title": "Temco Learn",
+        "title": "T3000 Help",
         "icon": "$(home)"
       },
       {

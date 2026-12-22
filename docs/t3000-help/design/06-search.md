@@ -23,7 +23,7 @@ The engine's own `uids` and `xrefmap.yml` are not used: cross-page links are rel
 ## Where the index is built
 
 ```
-temco-learn/
+T3000_Help/
 ├─ scripts/build-search-index.mjs   reads content/<product>/<version>/ and writes the index
 ├─ lib/search/                      the query: matching, ranking, facets, snippets
 └─ app/api/search/route.ts          the endpoint the interface calls

@@ -1,6 +1,6 @@
 # Content package
 
-The content package is the contract between a build engine and `temco-learn`. The site reads packages and never names an engine, so any engine can be replaced without touching the site.
+The content package is the contract between a build engine and `T3000_Help`. The site reads packages and never names an engine, so any engine can be replaced without touching the site.
 
 ## Shape
 
@@ -80,4 +80,4 @@ A package is rejected when:
 1. The engine is invoked by the product repository's own scripts — never by the application, never by the site.
 2. The engine's configuration stays with the product it builds.
 3. The engine's version is pinned by the product that uses it and recorded in `manifest.json`.
-4. DocFX is the default engine. Adding another is a product-level decision and requires no change in `temco-learn` and no change in the application.
+4. DocFX is the default engine. Adding another is a product-level decision and requires no change in `T3000_Help` and no change in the application.

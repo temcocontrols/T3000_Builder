@@ -6,7 +6,7 @@ One page for the whole system: what produces the documentation, what the site is
 
 ## What it is
 
-**Temco Learn is the documentation site** — a Next.js application in Fluent UI that hosts the published documentation of every product and every version, with search, an "On this page" rail, downloads and an assistant.
+**T3000 Help is the documentation site** — a Next.js application in Fluent UI that hosts the published documentation of every product and every version, with search, an "On this page" rail, downloads and an assistant.
 
 **T3000 Builder is the center tool** that manages the sources: the page registry, the checks, the drafting, the review and the publishing.
 
@@ -34,7 +34,7 @@ No page exists twice, and no delivery is edited by hand after it is built.
 | the engine's template | `docs/templates/t3000/` | hand-written, and used only for the rendered copies |
 | the generated metadata | `docs/help/index.json`, `page-meta.json`, `versions.json`, `help-ids.json` | the registry generator |
 | the package | `dist/docs/<product>/<version>/` | the engine |
-| the published package | `temco-learn/content/<product>/<version>/` | the publishing pipeline |
+| the published package | `T3000_Help/content/<product>/<version>/` | the publishing pipeline |
 | the engine itself | `tools/docfx.pin`, plus an optional checkout outside the tree | — |
 
 Pages are plain Markdown with no front matter, in the folders they already occupy. Nothing is moved, renamed or duplicated to satisfy a build; the registry is the only place where structure is declared.
@@ -101,7 +101,7 @@ Neither form is a submodule and neither is vendored, so a product's `git status`
              │ published                ▼
              ▼                     F1 in the product
  ┌──────────────────────────────────────────────────────────────────────────────┐
- │ TEMCO LEARN — the site                                                       │
+ │ T3000 HELP  — the site                                                       │
  │   Next.js + Fluent UI   /{product}/{version}/{page}                          │
  │   navigation from nav.json · search from the package's index or its own      │
  │   downloads · assistant with citations · home from products.json             │
@@ -112,7 +112,7 @@ Neither form is a submodule and neither is vendored, so a product's `git status`
 
 | Piece | Runs on | Serves |
 |---|---|---|
-| Temco Learn | the site's own host — a Node runtime, or a static export behind any static host | the documentation, at `/{product}/{version}/{page}` |
+| T3000 Help | the site's own host — a Node runtime, or a static export behind any static host | the documentation, at `/{product}/{version}/{page}` |
 | the engine | the build host | nothing; it writes files |
 | the center tool | the author's machine | nothing; it edits the sources and drives the builds |
 | the help file | the field machine | F1 inside the product, with no network |
@@ -123,7 +123,7 @@ Authoring and reading stay apart:
 
 | Surface | Shows |
 |---|---|
-| Temco Learn | everything published — anonymous, indexable |
+| T3000 Help | everything published — anonymous, indexable |
 | the site's own `/search`, `/api/search`, `/api/ask` | search over the published packages, and answers that cite pages |
 | a product's `downloads/` | the PDF, the help file and the source package for that version |
 | the center tool | the sources: the registry, the checks, the drafts, the review, the publish action |

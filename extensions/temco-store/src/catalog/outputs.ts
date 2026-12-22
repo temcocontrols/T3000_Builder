@@ -38,7 +38,7 @@ export const PROJECT_OUTPUTS: readonly ProjectOutput[] = [
 		kind: 'site',
 		label: 'Website',
 		mark: 'globe',
-		purpose: 'The pages a reader opens on Temco Learn',
+		purpose: 'The pages a reader opens on T3000 Help',
 		scripts: ['docs:site', 'docs:build']
 	},
 	{

@@ -1,12 +1,12 @@
-# Temco Learn — the published site
+# T3000 Help — the published site
 
-**What it is.** The website readers open: `https://temcocontrols.github.io/temco-learn/`. Static and read-only — no authoring, no drafts, no editing. A project's documentation is written in [T3000 Builder](../t3000-builder/README.md); this repository serves the result.
+**What it is.** The website readers open: `https://temcocontrols.github.io/T3000_Help/`. Static and read-only — no authoring, no drafts, no editing. A project's documentation is written in [T3000 Builder](../t3000-builder/README.md); this repository serves the result.
 
 **How it relates.** One direction only: the platform builds a project and imports that build here; nothing is ever written back to a project's sources.
 
 ```text
 T3000 Builder        pages → build → Add a Build → Make the Downloads → Publish
-Temco Learn         catalog → guard → build → deploy
+T3000 Help          catalog → guard → build → deploy
 ```
 
 | Step | Who does it | What it leaves behind |
@@ -17,7 +17,7 @@ Temco Learn         catalog → guard → build → deploy
 | **Publish** | the platform, in this clone | one commit and a push to `main` |
 | `catalog` → `guard` → `build:fast` | this repository's CI | `public/catalog.json` it then deploys as `dist/` |
 
-The full path, from an empty folder to a live page, is [introduction.md](../t3000-builder/introduction.md). It is its own repository (`temcocontrols/temco-learn`), cloned to `~/temco/temco-learn` unless `temcoLearn.siteRepo` says otherwise — the application is a client of that checkout, not its owner.
+The full path, from an empty folder to a live page, is [introduction.md](../t3000-builder/introduction.md). It is its own repository (`temcocontrols/T3000_Help`), cloned to `~/temco/T3000_Help` unless `temcoLearn.siteRepo` says otherwise — the application is a client of that checkout, not its owner.
 
 ## Stack
 
@@ -31,7 +31,7 @@ The full path, from an empty folder to a live page, is [introduction.md](../t300
 ## Layout
 
 ```text
-temco-learn/
+T3000_Help/
 ├── content/
 │   ├── config.json                 site-wide answers: repository, edit branch, hints
 │   ├── sections.json               the categories: documentation, training, tests, products, qa, topics
@@ -63,7 +63,7 @@ Committing the imports is deliberate: reviewable, free to host, and simple to ro
 
 | Workflow | Trigger | Steps |
 |---|---|---|
-| `pages.yml` | a push to `main` | `npm ci` · `npm run check` · `npm run build:fast` (`VITE_BASE=/temco-learn/`) · `npm run guard` · upload `dist` · deploy to Pages |
+| `pages.yml` | a push to `main` | `npm ci` · `npm run check` · `npm run build:fast` (`VITE_BASE=/T3000_Help/`) · `npm run guard` · upload `dist` · deploy to Pages |
 | `release.yml` | a `v*` tag matching `package.json` | `check` · `guard` · `build:fast` · pack the whole site as a zip |
 
 `guard` (`scripts/check-artifacts.mts`) fails the deploy when a catalogued version has no committed PDF, or when the manifest promises a `.chm` that is not on disk. CI never builds those files: a Linux runner has neither the fonts nor `hhc.exe`.

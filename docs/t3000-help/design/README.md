@@ -1,6 +1,6 @@
-# Temco Learn — the design
+# T3000 Help — the design
 
-The engineering design of Temco Learn: the documentation site, the pipeline that feeds it, and the rules that keep the two apart. T3000 is the first product it covers.
+The engineering design of T3000 Help: the documentation site, the pipeline that feeds it, and the rules that keep the two apart. T3000 is the first product it covers.
 
 Three things make up the system, and every document in this folder belongs to one of them:
 
@@ -8,7 +8,7 @@ Three things make up the system, and every document in this folder belongs to on
 |---|---|---|
 | **the sources** | Markdown plus the registry, in each product's repository | this folder — [05](05-content-and-registry.md) |
 | **the pipeline** | the center tool, the build engines, and the content package between them | this folder — [02](02-docfx-engine.md), [03](03-site-project.md) |
-| **the site** | Temco Learn, the Next.js application people read | [`../README.md`](../README.md), [`../content-package.md`](../content-package.md) |
+| **the site** | T3000 Help, the Next.js application people read | [`../README.md`](../README.md), [`../content-package.md`](../content-package.md) |
 
 The site is not the engine's output. A build engine turns sources into a **content package**, and the site reads packages: its own chrome, routing, search and assistant, over content it never had to render. DocFX is the default engine; another one may be used for a product that needs it, without a line of change in the site.
 

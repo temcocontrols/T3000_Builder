@@ -162,7 +162,7 @@ function steps(pending: number): string {
 
 /** The clone's own facts, and the paths a commit would take: the answer to "what am I about to push?". */
 function repository(state: PublishFacts): string {
-	const where = state.where ?? 'temcocontrols/temco-learn';
+	const where = state.where ?? 'temcocontrols/T3000_Help';
 	const committed = state.commit === undefined ? undefined : github('commit/' + state.commit, state.commit);
 	const distance = state.ahead === 0 ? 'nothing unpushed' : `${plural(state.ahead, 'commit')} unpushed`;
 	const head = `<div class="pub-head">${github('', where, 'pub-head__where')}<span class="pub-head__meta">${escapeHtml(
@@ -275,7 +275,7 @@ export function html(state: PublishFacts): string {
 
 	return [
 		hero({
-			eyebrow: 'Temco Learn',
+			eyebrow: 'T3000 Help',
 			mark: 'upload',
 			title: 'Publishing',
 			desc,

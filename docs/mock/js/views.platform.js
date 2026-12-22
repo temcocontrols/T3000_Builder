@@ -3,7 +3,7 @@
  *  Licensed under the MIT License. See License.txt in the project root for license information.
  *--------------------------------------------------------------------------------------------*/
 
-/* AI Hub, Temco Learn, Store and Settings. */
+/* AI Hub, T3000 Help, Store and Settings. */
 
 (function (M) {
 	'use strict';
@@ -298,7 +298,7 @@
 	/* ------------------------------------------------------------------ learn */
 
 	M.views['learn/home'] = {
-		title: 'Temco Learn',
+		title: 'T3000 Help',
 		render: function () {
 			var products = data.learnProducts;
 			var pages = products.reduce(function (total, product) { return total + product.pages; }, 0);
@@ -322,7 +322,7 @@
 				'<div class="learn-hero">' +
 				'<div class="learn-hero__inner">' +
 				'<div class="row" style="gap:10px;margin-bottom:10px">' +
-				ui.badge('Temco Learn', 'accent') +
+				ui.badge('T3000 Help', 'accent') +
 				'<span class="cell-muted" style="font-size:12px">the published site, as a reader sees it</span>' +
 				'</div>' +
 				'<h1 class="learn-hero__title">Documentation for Temco Controls products</h1>' +

@@ -6,7 +6,7 @@
 // The documentation guard: every claim a document makes about the code must still be true.
 //
 // A guide is a promise. It promises that `temcoLearn.site.downloads` is a real command, that `temcoLearn.siteRepo` is a
-// real setting, that `../temco-learn/README.md` is a real file, that the anchor at the end of a table row lands on a
+// real setting, that `../t3000-help/README.md` is a real file, that the anchor at the end of a table row lands on a
 // heading, that the JSON it shows is JSON, and that steps 1, 2, 3 … are numbered in order. None of that is checked by
 // the compiler, by the linter, or by any build: a renamed command turns a guide into a set of instructions that look
 // right and do nothing when followed, which is the most expensive kind of mistake because the reader blames themselves.
@@ -53,7 +53,7 @@ const FOLLOWED = [
 	join(docs, 'README.md'),
 	join(docs, 't3000-builder', 'README.md'),
 	join(docs, 't3000-builder', 'introduction.md'),
-	join(docs, 'temco-learn', 'README.md')
+	join(docs, 't3000-help', 'README.md')
 ];
 
 // ---------- what the code declares ----------

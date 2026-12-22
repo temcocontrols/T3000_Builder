@@ -1,6 +1,6 @@
 ﻿// Publishing the site: one commit, one push.
 //
-// The site is its own repository (`temcocontrols/temco-learn`), and the branch is the one the two of us work on. What
+// The site is its own repository (`temcocontrols/T3000_Help`), and the branch is the one the two of us work on. What
 // gets published is the *source*: content, the catalog it generates, and the code that renders it. GitHub Actions builds
 // the site from that commit and hands the result to Pages, so publishing is a commit and a push and the build stays
 // where it already is - in CI, with its own log.
@@ -76,7 +76,7 @@ export async function ensureRepo(root: string): Promise<PublishingTarget> {
 	try {
 		await git(root, ['rev-parse', '--git-dir']);
 	} catch {
-		throw new Error(root + ' is not a git clone. Clone temcocontrols/temco-learn there first.');
+		throw new Error(root + ' is not a git clone. Clone the T3000 Help repository there first.');
 	}
 	const target = await publishingTarget(root);
 	if (target === undefined) {
@@ -103,7 +103,7 @@ export async function publishSite(root: string, output: PublishSink, message?: s
 		output.appendLine('[publish] ' + String(changed.split('\n').length) + ' path(s) to commit');
 		await git(target.root, ['add', '--all']);
 		await git(target.root, [
-			'-c', 'user.name=Temco Learn',
+			'-c', 'user.name=T3000 Help',
 			'-c', 'user.email=learn@temcocontrols.com',
 			'commit', '-m', message !== undefined && message.trim().length > 0 ? message.trim() : 'docs: publish the site (' + new Date().toISOString().slice(0, 10) + ')'
 		]);

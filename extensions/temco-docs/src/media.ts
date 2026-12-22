@@ -6,7 +6,7 @@
 // change and nothing installed — it sees what Win+Shift+S, PrintScreen, Snipping Tool and every other capture
 // tool leave behind, which is exactly what "paste from the application" has to mean here.
 //
-// The rules are the design package's, not ours to invent (`docs/temco-learn/design/15-online-editor.md`,
+// The rules are the design package's, not ours to invent (`docs/t3000-help/design/15-online-editor.md`,
 // `14-governance.md`):
 //
 //   * the file goes into the page's own `media/`, named `NN-area-slug.png`;

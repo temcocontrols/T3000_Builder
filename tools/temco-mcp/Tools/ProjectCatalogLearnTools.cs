@@ -72,7 +72,7 @@ public sealed class CatalogTools(CatalogDb catalog, Audit audit)
 public sealed class LearnTools(IPlatformApi platform, Audit audit)
 {
     [McpServerTool(Name = "learn.search", Title = "Search the site", ReadOnly = true, Destructive = false, Idempotent = true, OpenWorld = false)]
-    [Description("Search the published Temco Learn content: topics, replies and release notes.")]
+    [Description("Search the published T3000 Help content: topics, replies and release notes.")]
     public Task<CallToolResult> Search(
         [Description("Words to look for.")] string query,
         CancellationToken cancellationToken = default) =>

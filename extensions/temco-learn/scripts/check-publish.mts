@@ -84,10 +84,10 @@ test('a folder that is not a clone is refused, because publishing it would push 
 });
 
 test('the branch Pages builds from is the one a publish pushes at', async () => {
-	const folder = repository('https://github.com/temcocontrols/temco-learn.git');
+	const folder = repository('https://github.com/temcocontrols/T3000_Help.git');
 	try {
 		const target = await ensureRepo(folder);
-		assert.equal(target.base, 'https://temcocontrols.github.io/temco-learn/');
+		assert.equal(target.base, 'https://temcocontrols.github.io/T3000_Help/');
 	} finally {
 		rmSync(folder, { recursive: true, force: true });
 	}
@@ -100,7 +100,8 @@ test('a remote that is not GitHub is not publishable, and says so', async () => 
 		assert.equal(await publishingTarget(folder), undefined);
 		await assert.rejects(
 			() => publishSite(folder, { appendLine: () => undefined }),
-			/has no GitHub `origin`/u		);
+			/has no GitHub `origin`/u
+		);
 	} finally {
 		rmSync(folder, { recursive: true, force: true });
 		rmSync(elsewhere, { recursive: true, force: true });

@@ -37,7 +37,7 @@ export interface Figure {
  * The eyebrow is the area's name, which is the one fact every page of that area shares.
  */
 export interface HeadOptions {
-	/** The area the page belongs to: `SQL`, `Documentation`, `Temco Learn`. */
+	/** The area the page belongs to: `SQL`, `Documentation`, `T3000 Help`. */
 	studio: string;
 	title: string;
 	mark: string;

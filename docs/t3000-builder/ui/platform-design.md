@@ -6,7 +6,7 @@ documents**: a site, a CHM, a PDF. A local AI reads the history of those sources
 Everything it knows lives in a local **SQLite catalog**.
 
 This document is the platform's own design. The **content** rules — the registry schema, the checks, the
-review flow, the publishing engine — are the design package in `design/temco-learn/`, which stays the
+review flow, the publishing engine — are the design package in `design/t3000-help/`, which stays the
 source of truth.
 
 ## How Microsoft's own documentation is managed, for comparison

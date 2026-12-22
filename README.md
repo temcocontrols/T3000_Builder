@@ -1,6 +1,6 @@
 # T3000 Builder
 
-T3000 Builder is the desktop application Temco uses to produce the documentation that ships with its products. It reads a product repository's pages, builds the site and the offline help from them, and publishes the result to [Temco Learn](https://github.com/temcocontrols/temco-learn), where it is released, downloaded, and shipped inside the product.
+T3000 Builder is the desktop application Temco uses to produce the documentation that ships with its products. It reads a product repository's pages, builds the site and the offline help from them, and publishes the result to [T3000 Help](https://github.com/temcocontrols/T3000_Help), where it is released, downloaded, and shipped inside the product.
 
 The application is built on VS Code - the open-source Code - OSS tree, base `1.144.0` - so the editor, the terminal, source control and the extension model are the familiar ones. Everything Temco adds is a module: a real extension with one namespace and one purpose, compiled into the application, with nothing to install.
 
@@ -22,7 +22,7 @@ The application is built on VS Code - the open-source Code - OSS tree, base `1.1
 |---|---|
 | help pages edited and compiled to a `.chm` by `dr.explain` | Markdown pages in a product repository, edited in the platform |
 | one compiled help file, produced on one desktop | site, PDF and CHM built from one source by the project's own scripts |
-| the help file copied into the T3000 release folder by hand | published, released and downloaded from Temco Learn, then placed in the release |
+| the help file copied into the T3000 release folder by hand | published, released and downloaded from T3000 Help, then placed in the release |
 | documentation readable only inside the product | the same pages read and searched online before the product is installed |
 
 ## The flow
@@ -35,9 +35,9 @@ The application is built on VS Code - the open-source Code - OSS tree, base `1.1
              docs:site / docs:build  ->  dist/docs
              build:help:dry          ->  <version>.chm
 
-3  publish   the build is copied into temco-learn, committed there, and pushed
+3  publish   the build is copied into T3000 Help, committed there, and pushed
 
-4  release   temco-learn tags a version; the site, the zip, the PDFs and the CHMs
+4  release   T3000_Help tags a version; the site, the zip, the PDFs and the CHMs
              become the release's assets
 
 5  ship      the zip and the CHM are downloaded and placed in the T3000 release
@@ -50,10 +50,10 @@ Step 2 needs the tools the repository's own scripts ask for: Chromium prints the
 
 | Output | Built by | Lands in | Read by |
 |---|---|---|---|
-| site folder (`dist/docs`) | the product repository's `docs:site` / `docs:build`, run from the platform's Builds page | `temco-learn` at `public/imported/<product>/<version>/` | a browser, as one page of the site |
-| Markdown content | the platform's pages, written into the project | `temco-learn` at `content/<product>/<version>/` | the site's reader and its search |
-| PDF | `npm run pdf` in `temco-learn` (Chromium prints each page) | `public/pdf/<product>/<version>.pdf` for the whole guide, and one PDF per page under `public/pdf/<product>/<version>/` | a reader without the product |
-| CHM | `npm run chm` in `temco-learn`, or `build:help:dry` in the product repository | `public/chm/<product>/<version>.chm`, and the product's release folder | the product's own Help menu |
+| site folder (`dist/docs`) | the product repository's `docs:site` / `docs:build`, run from the platform's Builds page | `T3000_Help` at `public/imported/<product>/<version>/` | a browser, as one page of the site |
+| Markdown content | the platform's pages, written into the project | `T3000_Help` at `content/<product>/<version>/` | the site's reader and its search |
+| PDF | `npm run pdf` in `T3000_Help` (Chromium prints each page) | `public/pdf/<product>/<version>.pdf` for the whole guide, and one PDF per page under `public/pdf/<product>/<version>/` | a reader without the product |
+| CHM | `npm run chm` in `T3000_Help`, or `build:help:dry` in the product repository | `public/chm/<product>/<version>.chm`, and the product's release folder | the product's own Help menu |
 
 Nothing is produced from a page that is not in the registry, and nothing is published from the platform: the platform writes a page only when asked, and the site builds from what was committed.
 
@@ -165,8 +165,8 @@ The number is a floor, not an appointment - nothing forces a Temco release when 
 | [`docs/t3000-builder/naming.md`](docs/t3000-builder/naming.md) | every identifier, title and namespace |
 | [`docs/t3000-builder/entry-points.md`](docs/t3000-builder/entry-points.md) | the two seams where product code joins VS Code |
 | [`docs/t3000-builder/catalog.md`](docs/t3000-builder/catalog.md) | the catalog the platform reads and writes |
-| [`docs/temco-learn/README.md`](docs/temco-learn/README.md) | the published site: content model, engine, offline artifacts, review flow |
-| [`docs/temco-learn/content-package.md`](docs/temco-learn/content-package.md) | what a product ships for the site to build |
+| [`docs/t3000-help/README.md`](docs/t3000-help/README.md) | the published site: content model, engine, offline artifacts, review flow |
+| [`docs/t3000-help/content-package.md`](docs/t3000-help/content-package.md) | what a product ships for the site to build |
 | [`docs/README.md`](docs/README.md) | the map of all of the above |
 
 ## Credit

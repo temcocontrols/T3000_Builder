@@ -27,9 +27,10 @@ import { suite, standalone } from './harness.mts';
 /** Where a site clone may be, in the order it is looked for. */
 const CANDIDATES = [
 	process.env['TEMCO_SITE'],
-	join(homedir(), 'temco', 'source', 'temco-learn'),
+	join(homedir(), 'temco', 'source', 'T3000_Help'),
+	join(homedir(), 'temco', 'T3000_Help'),
 	join(homedir(), 'temco', 'temco-learn'),
-	join(homedir(), 'temco-learn')
+	join(homedir(), 'T3000_Help')
 ].filter((path): path is string => typeof path === 'string' && path.length > 0);
 
 const site = CANDIDATES.find(path => existsSync(join(path, 'scripts', 'check-artifacts.mts')));

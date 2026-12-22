@@ -457,7 +457,7 @@
       },
       {
         "command": "temcoDocs.openLearn",
-        "title": "Open the Temco Learn Portal",
+        "title": "Open the T3000 Help Portal",
         "category": "Temco Docs",
         "icon": "$(globe)"
       },

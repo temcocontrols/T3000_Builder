@@ -143,7 +143,7 @@ const rowsOf = (html: string): { title: string; meta: string; command: string }[
 
 test('the page opens by saying what this module is, counting from the data and naming no project in its prose', () => {
 	const html = overview.html(state());
-	assert.match(html, /Temco Learn is the documentation website\./u);
+	assert.match(html, /T3000 Help is the documentation website\./u);
 	assert.match(html, /It is built from its own repository/u);
 	assert.match(html, /It holds 2 projects, 3 versions and 4 pages today/u);
 	assert.equal(html.includes('az-lead__stats'), false, 'the page opens on a row of figures');
@@ -204,11 +204,11 @@ test('with nothing built and nothing published, the callout says so, and the thr
 
 test('the page says the repository has moved on, and names the one act that fixes it', () => {
 	const clone = {
-		folder: 'C:/Temco/temco-learn', ready: true, cloned: true, behind: 3, ahead: 0, changes: [],
+		folder: 'C:/Temco/T3000_Help', ready: true, cloned: true, behind: 3, ahead: 0, changes: [],
 		installed: true, built: true, commit: '164232f', at: new Date(Date.now() - 3600e3).toISOString()
 	};
 	const moved = overview.html(state({ repo: clone }));
-	assert.match(moved, /temco-learn has 3 commits you do not have/u);
+	assert.match(moved, /T3000 Help has 3 commits you do not have/u);
 	assert.match(moved, /data-command="temcoLearn\.site\.update"/u);
 	assert.match(moved, /data-command="temcoLearn\.site\.page"/u);
 	// It is the first thing on the page after the title: the reader arrives here, so the sentence a reader needs comes first.

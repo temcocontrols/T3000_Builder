@@ -140,7 +140,7 @@ export class OverviewTree implements vscode.TreeDataProvider<Row> {
 		if (item !== undefined) {
 			return [];
 		}
-		const entry = row('Temco Learn', 'cloud-upload', {
+		const entry = row('T3000 Help', 'cloud-upload', {
 			tooltip: 'Open the Overview page: what is on the website, what is waiting, and where it is published',
 			command: { command: 'temcoLearn.overview', title: 'Open the Overview Page' }
 		});
@@ -280,7 +280,7 @@ export class BrowseTree implements vscode.TreeDataProvider<Row> {
 		const entry = group('Preview the Site', stateIcon(status, ready), {
 			tooltip: ready
 				? `${stateWord(status, ready)} —${status.reason ?? `${siteRepo()}: clone, build, run and read the log on one page`}`
-				: `Not set up —${siteRepo()} is not the clone of temcocontrols/temco-learn. Open the page to clone it there.`,
+				: `Not set up —${siteRepo()} is not the clone of temcocontrols/T3000_Help. Open the page to clone it there.`,
 			state: vscode.TreeItemCollapsibleState.Expanded,
 			command: { command: 'temcoLearn.site.page', title: 'Open the Site Page' },
 			kids: this.siteRows(ready, running)
@@ -294,14 +294,14 @@ export class BrowseTree implements vscode.TreeDataProvider<Row> {
 	private siteRows(ready: boolean, running: boolean): Row[] {
 		// No clone: the two ways to get one, and both of them are on the page as well.
 		if (!ready) {
-			const clone = row('Clone temco-learn…', 'cloud-download', {
-				description: 'into ~/temco/temco-learn',
-				tooltip: 'Clone temcocontrols/temco-learn, then install and build it from the Site page',
-				command: { command: 'temcoLearn.site.clone', title: 'Clone temco-learn' }
+			const clone = row('Clone T3000 Help…', 'cloud-download', {
+				description: 'into ~/temco/T3000_Help',
+				tooltip: 'Clone temcocontrols/T3000_Help, then install and build it from the Site page',
+				command: { command: 'temcoLearn.site.clone', title: 'Clone T3000 Help' }
 			});
 			clone.id = 'temcoLearn.browse.site.clone';
 			const existing = row('Use an Existing Clone…', 'folder-opened', {
-				tooltip: 'Point Temco Learn at a clone that is already on this machine',
+				tooltip: 'Point T3000 Help at a clone that is already on this machine',
 				command: { command: 'temcoLearn.site.useExisting', title: 'Use an Existing Clone' }
 			});
 			existing.id = 'temcoLearn.browse.site.useExisting';

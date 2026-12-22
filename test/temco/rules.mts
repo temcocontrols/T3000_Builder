@@ -340,13 +340,13 @@ test('a page address is a path the site routes, never a fragment', () => {
 		[
 			repo.pageUrl('http://localhost:1025/', 't3000', '2026.01', 'control/inputs'),
 			repo.pageUrl('http://localhost:1025/', 't3000-builder', '1.0'),
-			repo.pageUrl('https://temcocontrols.github.io/temco-learn/', 't3000', '2026.01', 'index'),
+			repo.pageUrl('https://temcocontrols.github.io/T3000_Help/', 't3000', '2026.01', 'index'),
 			repo.pageUrl('http://localhost:1025/')
 		],
 		[
 			'http://localhost:1025/t3000/2026.01/control/inputs',
 			'http://localhost:1025/t3000-builder/1.0',
-			'https://temcocontrols.github.io/temco-learn/t3000/2026.01/index',
+			'https://temcocontrols.github.io/T3000_Help/t3000/2026.01/index',
 			'http://localhost:1025/'
 		],
 		'a nested page keeps its slashes, a project keeps the mount point, and the site itself is still its own address'

@@ -131,7 +131,7 @@ iframe { flex: 1; border: 0; width: 100%; background: #fff; }
 	<button class="note__act" id="note-action" type="button" hidden></button>
 	<button class="note__x" id="note-close" type="button" title="Dismiss" aria-label="Dismiss">✕</button>
 </div>
-${url === undefined ? '<div class="nothing">The site is not running. Start it from the Temco Learn panel, or choose a project and version.</div>' : `<iframe id="page" title="${escape(title)}" src="${escape(frameAddress(url))}"></iframe>`}
+${url === undefined ? '<div class="nothing">The site is not running. Start it from the T3000 Help panel, or choose a project and version.</div>' : `<iframe id="page" title="${escape(title)}" src="${escape(frameAddress(url))}"></iframe>`}
 <script nonce="${nonce}">
 (function () {
 	const api = acquireVsCodeApi();
@@ -241,7 +241,7 @@ export class Preview implements vscode.Disposable {
 	note(level: NoteLevel, text: string, action?: NoteAction): void {
 		this.strip = action === undefined ? { level, text } : { level, text, action };
 		if (this.panel === undefined) {
-			this.render('Temco Learn');
+			this.render('T3000 Help');
 			return;
 		}
 		this.panel.reveal(vscode.ViewColumn.Active, false);

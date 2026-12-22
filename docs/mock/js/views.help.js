@@ -135,7 +135,7 @@
 				ui.group({
 					label: 'Start Here',
 					count: '4 pages',
-					note: 'The documentation is a project like any other: its pages are in the Documents tree, and the site they build is Temco Learn.',
+					note: 'The documentation is a project like any other: its pages are in the Documents tree, and the site they build is T3000 Help.',
 					body:
 						link('graduation', 'Getting started with T3000', 'install, connect, and a first point that answers', 'learn/t3000') +
 						link('key', 'Keyboard shortcuts', 'the keys this window binds, by group', 'help/keys') +

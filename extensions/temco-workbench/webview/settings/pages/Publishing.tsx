@@ -22,7 +22,7 @@ export function Publishing({ state, ask }: Props): React.ReactElement {
 			<Hero
 				title="Publishing"
 				mark={<CloudArrowUpRegular fontSize={17} />}
-				desc="What a release takes with it and which channel it goes out on. Publishing never edits a page; it copies artifacts that Build Center already built, and the site's own address is Temco Learn's to set."
+				desc="What a release takes with it and which channel it goes out on. Publishing never edits a page; it copies artifacts that Build Center already built, and the site's own address is T3000 Help's to set."
 				note={<span className="az-note__text">{`${String(on)} of ${String(state.artifacts.length)} artifacts · ${state.channel.toLowerCase()} channel`}</span>}
 				actions={
 					<Action
@@ -93,7 +93,7 @@ export function Publishing({ state, ask }: Props): React.ReactElement {
 					items={[
 						{ title: 'Channel', value: state.channel },
 						{ title: 'Artifacts', value: `${String(on)} of ${String(state.artifacts.length)}` },
-						{ title: 'Site', value: 'Temco Learn · Site', mono: true }
+						{ title: 'Site', value: 'T3000 Help · Site', mono: true }
 					]}
 				/>
 			</Section>

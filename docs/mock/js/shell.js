@@ -824,7 +824,7 @@
 			{ label: 'Workspaces', run: function () { openModule('workspaces'); } },
 			{ label: 'Documentation', run: function () { openModule('docs'); } },
 			{ label: 'AI Hub', run: function () { openModule('ai'); } },
-			{ label: 'Temco Learn', run: function () { openModule('learn'); } },
+			{ label: 'T3000 Help', run: function () { openModule('learn'); } },
 			{ separator: true },
 			{ label: 'Devices', run: function () { openModule('devices'); } },
 			{ label: 'I/O Studio', run: function () { openModule('io'); } },

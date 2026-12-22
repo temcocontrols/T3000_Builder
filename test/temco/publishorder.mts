@@ -44,7 +44,7 @@ interface Scene {
 	head: string;
 }
 
-let scene: Scene = { clone: true, origin: 'https://github.com/temcocontrols/temco-learn.git', changed: 'M content/a.json\n?? public/pdf/x.pdf', head: 'abc1234' };
+let scene: Scene = { clone: true, origin: 'https://github.com/temcocontrols/T3000_Help.git', changed: 'M content/a.json\n?? public/pdf/x.pdf', head: 'abc1234' };
 let calls: Call[] = [];
 
 const fakeGit = async (dir: string, args: readonly string[]): Promise<string> => {
@@ -104,7 +104,7 @@ const test = (name: string, run: () => Promise<void> | void): void => group.test
 
 /** Each case starts from a healthy clone and an empty record. */
 function fresh(over: Partial<Scene> = {}): void {
-	scene = { clone: true, origin: 'https://github.com/temcocontrols/temco-learn.git', changed: 'M content/a.json', head: 'abc1234', ...over };
+	scene = { clone: true, origin: 'https://github.com/temcocontrols/T3000_Help.git', changed: 'M content/a.json', head: 'abc1234', ...over };
 	calls = [];
 }
 
@@ -169,7 +169,7 @@ test('a clone with no GitHub origin is refused, because there is nowhere to publ
 
 test('the site address is the repository\'s Pages address', async () => {
 	fresh();
-	assert.equal((await publish.publishingTarget('SITE'))?.base, 'https://temcocontrols.github.io/temco-learn/');
+	assert.equal((await publish.publishingTarget('SITE'))?.base, 'https://temcocontrols.github.io/T3000_Help/');
 
 	fresh({ origin: 'git@github.com:temcocontrols/temcocontrols.github.io.git' });
 	assert.equal(
