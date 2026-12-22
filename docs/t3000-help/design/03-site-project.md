@@ -9,7 +9,7 @@ docs/
 ├─ index.md            hand-written — the landing page of the rendered copy and of the package
 ├─ t3000/toc.yml       generated — the left navigation for an area
 ├─ legacy/toc.yml      generated
-├─ temco-learn/design/toc.yml  generated
+├─ t3000-help/design/toc.yml   generated
 └─ templates/t3000/    hand-written template layer (04-template.md)
 ```
 
@@ -27,7 +27,7 @@ Written by `scripts/docs-registry.mjs` (`npm run docs:registry`) and verified wi
     "content": [
       { "files": ["**/*.md"], "src": "t3000",              "dest": "t3000" },
       { "files": ["**/*.md"], "src": "legacy",             "dest": "legacy" },
-      { "files": ["**/*.md"], "src": "temco-learn/design", "dest": "design" },
+      { "files": ["**/*.md"], "src": "t3000-help/design", "dest": "design" },
       { "files": ["index.md"] }
     ],
     "resource": [
@@ -71,7 +71,7 @@ Written by `scripts/docs-registry.mjs` (`npm run docs:registry`) and verified wi
 | Setting | Why this value |
 |---|---|
 | `content` per source, each with an explicit `src` and `dest` | the URL is `dest` plus the path, so where content physically lives never appears in a URL |
-| `temco-learn/design` mapped to `dest: "design"` | the design package is published as the **Contributing** area while keeping its own folder name on disk |
+| `t3000-help/design` mapped to `dest: "design"` | the design package is published as the **Contributing** area while keeping its own folder name on disk |
 | `resource` globs include pdf and zip | the offline package and the PDF are downloadable from the site itself |
 | `template` order | `default` (base) → `modern` (the Learn-style layout) → `templates/t3000` (the project's; the last entry wins per file) |
 | `globalMetadata._gitContribute` | powers the "Edit this page" and "View source" links with no per-page metadata |
@@ -132,7 +132,7 @@ The engine renders a copy of the corpus; the product's build turns that copy int
 |---|---|---|
 | `docs/t3000/quick-start/overview.md` | `pages/quick-start/overview.md` | `/t3000/13.0/quick-start/overview` |
 | `docs/legacy/implementations/…/X.md` | `pages/legacy/implementations/…/X.md` | `/t3000/13.0/legacy/implementations/…/X` |
-| `docs/temco-learn/design/01-platform.md` | `pages/design/01-platform.md` | `/t3000/13.0/design/01-platform`, `noindex` |
+| `docs/t3000-help/design/01-platform.md` | `pages/design/01-platform.md` | `/t3000/13.0/design/01-platform`, `noindex` |
 | `docs/t3000/media/run.png` | `assets/run.png` | served in place |
 | `docs/index.md` | `pages/index.md` | the package's landing page |
 
@@ -234,7 +234,7 @@ items:
 
 ```
 docs/docfx.json                 docs/toc.yml
-docs/t3000/toc.yml              docs/legacy/toc.yml        docs/temco-learn/design/toc.yml
+docs/t3000/toc.yml              docs/legacy/toc.yml        docs/t3000-help/design/toc.yml
 docs/help/manual.json           docs/help/reference.json   docs/help/engineering.json   (the help-file manifests)
 docs/help/index.json            docs/help/page-meta.json   docs/help/docs-meta.json
 docs/help/versions.json

@@ -105,7 +105,8 @@ A module's documentation lives in `docs/t3000-builder/modules/temco-<module>/` (
 | **reserved** | `README.md` only | nothing is compiled and nothing ships |
 | **active** | manifest, tsconfig, `src/` | compiled and shipped as a built-in extension |
 
-Only `temco-docs` is active today.
+Ten modules are active today and four are reserved — the register, with each module's state and purpose, is
+[../modules/README.md](./modules/README.md).
 
 Nothing needs registering for a module to build or ship: the build picks up every `extensions/*/package.json`, the root install brings in each folder's own dependencies, and web builds skip anything that is not a web extension.
 

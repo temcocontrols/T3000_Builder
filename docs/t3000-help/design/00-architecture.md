@@ -28,7 +28,7 @@ No page exists twice, and no delivery is edited by hand after it is built.
 
 | Piece | Path in the product repository | Written by |
 |---|---|---|
-| the pages | `docs/t3000/**`, `docs/legacy/**`, `docs/temco-learn/design/**` | authors |
+| the pages | `docs/t3000/**`, `docs/legacy/**`, `docs/t3000-help/design/**` | authors |
 | the structure | `docs/help/registry.json` | authors; every check reads it |
 | the engine's project | `docs/docfx.json`, `docs/toc.yml` | generated from the registry |
 | the engine's template | `docs/templates/t3000/` | hand-written, and used only for the rendered copies |
@@ -80,7 +80,7 @@ Neither form is a submodule and neither is vendored, so a product's `git status`
 │                                                                              │
 │   docs/t3000/**.md          the pages            ← never moved, never renamed │
 │   docs/legacy/**.md         engineering notes                                │
-│   docs/temco-learn/design/  the design, noindex                              │
+│   docs/t3000-help/design/   the design, noindex                              │
 │                                                                              │
 │   docs/help/registry.json   the structure: chapters, order, owner, code globs │
 │   docs/templates/t3000/     the look of the rendered copies                  │

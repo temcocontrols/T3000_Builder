@@ -16,7 +16,7 @@ docs/help/registry.json  ──►  docfx.json · toc.yml (×4) · help-file man
 docs/
 ├─ t3000/                 product documentation      (user audience, ships in the help file and the site)
 ├─ legacy/                engineering notes          (developer audience, site only)
-├─ temco-learn/design/    the design package         (contributing audience, site, noindex)
+├─ t3000-help/design/     the design package         (contributing audience, site, noindex)
 ├─ help/                  build definitions and the registry — not content
 │  ├─ registry.json       the single source of the structure
 │  ├─ manual.json         → T3000_Help.chm           (generated)
@@ -59,7 +59,7 @@ docs/
   "areas": {                       // what becomes a toc.yml and a docfx content entry
     "t3000":  { "title": "T3000", "path": "t3000",  "site": true, "chm": ["manual", "reference"], "noindex": false },
     "legacy": { "title": "Legacy / Engineering", "path": "legacy", "site": true, "chm": ["engineering"], "noindex": false },
-    "design": { "title": "Contributing", "path": "temco-learn/design", "site": true, "chm": [], "noindex": true }
+    "design": { "title": "Contributing", "path": "t3000-help/design", "site": true, "chm": [], "noindex": true }
   },
   "pages": {
     "t3000/features/trendlogs": {
@@ -89,7 +89,7 @@ docs/
 }
 ```
 
-An area carries its own `path`, because an area's name and its folder on disk need not agree: the *Contributing* area is `design` in every URL and `temco-learn/design` on disk, which keeps the design package's own folder name intact.
+An area carries its own `path`, because an area's name and its folder on disk need not agree: the *Contributing* area is `design` in every URL and `t3000-help/design` on disk, which keeps the design package's own folder name intact.
 
 ### Splitting a large registry
 
@@ -202,7 +202,7 @@ It is loaded lazily on the first search interaction, so it costs nothing on a no
 
 ### The files the engine reads
 
-`docfx.json`, `docs/toc.yml`, `docs/t3000/toc.yml`, `docs/legacy/toc.yml` and `docs/temco-learn/design/toc.yml` — their exact shape and the parity assertion are in [03](03-site-project.md).
+`docfx.json`, `docs/toc.yml`, `docs/t3000/toc.yml`, `docs/legacy/toc.yml` and `docs/t3000-help/design/toc.yml` — their exact shape and the parity assertion are in [03](03-site-project.md).
 
 ## Staleness
 
